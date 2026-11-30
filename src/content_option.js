@@ -13,9 +13,9 @@ const dataportfolio = [
     link: "https://github.com/ThanhNg224/mobile-starter-kits",
   },
   {
-    id: "deskBridge",
-    title: "DeskBridge",
-    link: "https://github.com/ThanhNg224/DeskBridge",
+    id: "deskAcross",
+    title: "DeskAcross",
+    link: "https://github.com/ThanhNg224/DeskAcross",
   },
   {
     id: "viettel",

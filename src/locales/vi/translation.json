@@ -103,8 +103,8 @@
       "mobileStarterKits": {
         "description": "4 mẫu ứng dụng và 3 mẫu SDK cho Android, Flutter và React Native. App Android có hai bản dùng Jetpack Compose hoặc XML/ViewBinding. Các mẫu SDK có định nghĩa kiểu lỗi và app mẫu để thử tích hợp."
       },
-      "deskBridge": {
-        "description": "Đưa con trỏ qua mép màn hình Mac để dùng chung chuột và bàn phím với thiết bị Android. DeskBridge kết nối qua USB hoặc Wi-Fi, đồng bộ văn bản đã sao chép theo cả hai chiều. Có thể tải từ GitHub hoặc cài qua Homebrew."
+      "deskAcross": {
+        "description": "Đưa con trỏ qua mép màn hình Mac để dùng chung chuột và bàn phím với thiết bị Android. DeskAcross kết nối qua USB hoặc Wi-Fi, đồng bộ văn bản đã sao chép theo cả hai chiều. Có thể tải từ GitHub hoặc cài qua Homebrew."
       },
       "viettel": {
         "description": "Mình làm ứng dụng kiosk Android cho Viettel để kiểm tra giấy tờ tùy thân và hộ chiếu. Kiosk đọc vùng MRZ và chip NFC, đối chiếu khuôn mặt, hỗ trợ ký số và thanh toán QR trên môi trường thử nghiệm VNPAY."

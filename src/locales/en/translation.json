@@ -103,8 +103,8 @@
       "mobileStarterKits": {
         "description": "Four app starters and three SDK starters for Android, Flutter, and React Native. The Android app starters cover both Jetpack Compose and XML/ViewBinding. The SDK starters include typed errors and example host apps."
       },
-      "deskBridge": {
-        "description": "Share a Mac’s mouse and keyboard with Android by moving across the screen edge. DeskBridge relays input over USB or Wi-Fi, syncs clipboard text in both directions, and is available via GitHub and Homebrew."
+      "deskAcross": {
+        "description": "Share a Mac’s mouse and keyboard with Android by moving across the screen edge. DeskAcross relays input over USB or Wi-Fi, syncs clipboard text in both directions, and is available via GitHub and Homebrew."
       },
       "viettel": {
         "description": "Android kiosk for Viettel that verifies IDs and passports using MRZ OCR, NFC chip reading, and face matching. It integrates digital signing and VNPAY sandbox QR payments."
