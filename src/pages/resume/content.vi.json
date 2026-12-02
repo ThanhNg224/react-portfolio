@@ -1,0 +1,158 @@
+{
+  "name": "Nguyễn Phúc Thành",
+  "headline": "Lập trình viên mobile",
+  "location": "Hà Nội, Việt Nam",
+  "summary": "Mình là lập trình viên mobile, phát triển ứng dụng và SDK trên Android native (Kotlin), Flutter (Dart) và React Native. Mình từng làm SDK cho eKYC ngân hàng, chấm điểm tín dụng và quảng cáo trên mobile. Với HeyJapan, ứng dụng học tiếng Nhật có hơn 10 triệu người học trên toàn thế giới, mình phát triển các tính năng Android cốt lõi, kiếm tiền, phân tích dữ liệu và triển khai tính năng. Mình cũng làm phần mềm cho các thiết bị chạy Android dùng để xác minh danh tính, chấm công và kiểm soát ra vào.",
+  "sections": [
+    {
+      "id": "experience",
+      "title": "Kinh nghiệm",
+      "entries": [
+        {
+          "title": "Kalapa JSC",
+          "subtitle": "Lập trình viên mobile – SDK Fintech (eKYC)",
+          "date": "Tháng 6/2026 – Hiện tại",
+          "location": "Hà Nội, Việt Nam",
+          "bullets": [
+            "Phát triển và bảo trì SDK eKYC trên mobile cho ngân hàng số, bao gồm các dự án tích hợp với Shinhan Bank và VPBank.",
+            "Xây dựng ứng dụng mẫu để hỗ trợ đối tác tích hợp và kiểm thử chất lượng nội bộ.",
+            "Làm việc với đội kỹ thuật của đối tác để giải quyết các vấn đề về tương thích thiết bị và hiệu năng khi tích hợp SDK.",
+            "Tối ưu xử lý sinh trắc học theo thời gian thực để cải thiện độ phản hồi của quy trình xác minh danh tính."
+          ]
+        },
+        {
+          "title": "Công ty Cổ phần Công nghệ eUp (eUp Group)",
+          "subtitle": "Lập trình viên mobile – Ứng dụng học ngoại ngữ HeyJapan",
+          "date": "Tháng 4/2025 – Tháng 5/2026",
+          "location": "Hà Nội, Việt Nam",
+          "bullets": [
+            "Phát triển các tính năng Android cốt lõi cho HeyJapan, một ứng dụng học tập quy mô lớn dành cho người dùng cá nhân.",
+            "Xây dựng quy trình học tập và đánh giá, đồng thời tối ưu hiệu năng trên các thiết bị cấu hình thấp.",
+            "Hỗ trợ kiếm tiền và triển khai tính năng có kiểm soát thông qua quảng cáo, mua hàng trong app, phân tích dữ liệu và cấu hình từ xa."
+          ]
+        },
+        {
+          "title": "ATIN – Advanced Technology Innovations",
+          "subtitle": "Lập trình viên Fullstack (tập trung vào mobile)",
+          "date": "Tháng 3/2024 – Tháng 4/2025",
+          "location": "Hà Nội, Việt Nam",
+          "bullets": [
+            "Phát triển ứng dụng Android cho thiết bị sinh trắc học, tích hợp phần cứng và xác minh danh tính vào quy trình trên thiết bị.",
+            "Hiện đại hóa các ứng dụng Android cũ bằng cách chuyển tính năng sang kiến trúc phân lớp.",
+            "Phát triển giải pháp Android cho doanh nghiệp Viettel và SunGroup, phối hợp với đội backend và thiết kế sản phẩm."
+          ]
+        },
+        {
+          "title": "FPT Software",
+          "subtitle": "Thực tập đào tạo C++",
+          "date": "Tháng 10/2023 – Tháng 3/2024",
+          "bullets": [
+            "Áp dụng C++ và lập trình hướng đối tượng (OOP) trong các bài tập về cấu trúc dữ liệu và giải thuật."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "projects",
+      "title": "Dự án",
+      "entries": [
+        {
+          "title": "Mobile App & SDK Starter Suite",
+          "subtitle": "Kotlin, Jetpack Compose, XML/ViewBinding, Flutter, Dart, React Native, Expo, TypeScript, Swift",
+          "url": "https://github.com/ThanhNg224/mobile-starter-kits",
+          "bullets": [
+            "Xây dựng bảy bộ khởi tạo có thể tái sử dụng trên Android native, Flutter và React Native: bốn bộ cho ứng dụng và ba bộ cho SDK, với lựa chọn XML/ViewBinding và Jetpack Compose riêng cho ứng dụng Android.",
+            "Áp dụng Clean Architecture theo hướng feature-first trong các bộ khởi tạo ứng dụng Android và Flutter. Xây dựng giao diện Android tái sử dụng với Material 3 và design token, quản lý state Flutter với Riverpod và Freezed, tổ chức các tính năng React Native với Expo Router và TanStack Query.",
+            "Thiết kế SDK với API công khai rõ ràng, lỗi có kiểu và ứng dụng host mẫu. Xây dựng Expo native module của SDK React Native bằng Kotlin và Swift, đồng thời thiết lập kiểm tra tự động cho tính tương thích API và tích hợp package."
+          ]
+        },
+        {
+          "title": "DeskAcross – Chia sẻ chuột và bàn phím từ Mac sang Android",
+          "subtitle": "Swift, Java, macOS, Android, ADB",
+          "url": "https://github.com/ThanhNg224/DeskAcross",
+          "bullets": [
+            "Xây dựng ứng dụng macOS và dịch vụ Android cho phép chuyển quyền điều khiển chuột và bàn phím khi con trỏ đến cạnh màn hình.",
+            "Chuyển tiếp thao tác qua USB và Wi-Fi bằng ADB, đồng bộ văn bản trong clipboard theo hai chiều và phát hành bản build qua GitHub và Homebrew."
+          ]
+        },
+        {
+          "title": "Viettel EID/Passport Verification App – Giải pháp kiosk Android (Xây dựng cho Viettel dựa trên thiết kế Figma chính thức)",
+          "subtitle": "Kotlin, MVVM, Jetpack, ML Kit, REST API",
+          "bullets": [
+            "Phát triển ứng dụng kiosk Android bằng Kotlin theo MVVM + Clean Architecture, triển khai trên thiết bị Joyusing Z10S Pro với khả năng xử lý vòng đời ổn định và tích hợp phần cứng.",
+            "Tích hợp SDK của nhà sản xuất cho camera, đầu đọc NFC và các mô-đun sinh trắc học; xây dựng luồng chụp và xử lý bất đồng bộ bằng Coroutines để hoạt động thời gian thực mượt mà, ổn định.",
+            "Xây dựng toàn bộ quy trình xác minh danh tính: chụp giấy tờ, OCR vùng MRZ, tiền xử lý ảnh bằng ML Kit, đọc chip NFC và đối sánh khuôn mặt qua Face Engine API.",
+            "Kết nối hệ thống backend của Viettel bằng Retrofit và REST API bảo mật; tích hợp thanh toán QR VNPAY trên môi trường sandbox cùng các mô-đun ký số để xác thực giao dịch."
+          ]
+        },
+        {
+          "title": "File Recovery – Ứng dụng Android khôi phục dữ liệu đa phương tiện",
+          "subtitle": "Kotlin, MVVM, Hilt, Jetpack, Coroutines, Material 3, Ads SDK (IAA)",
+          "bullets": [
+            "Phát triển ứng dụng Android đầy đủ tính năng để quét, xem trước và khôi phục dữ liệu đã xóa (hình ảnh, video, âm thanh, tài liệu) mà không cần quyền root.",
+            "Tích hợp quảng cáo trong ứng dụng (IAA) qua SDK JitPack tùy chỉnh cho banner, quảng cáo xen kẽ và quảng cáo có thưởng làm hệ thống kiếm tiền chính.",
+            "Xây dựng với MVVM + Hilt, Coroutines/Flow cho I/O bất đồng bộ và các API Scoped Storage hiện đại, xử lý quyền runtime để truy cập dữ liệu an toàn."
+          ]
+        },
+        {
+          "title": "Device Management System – Android OTA Agent & Monitoring Platform (Xây dựng cho SunWorld của SunGroup)",
+          "subtitle": "Kotlin, JavaScript, Node.js, Next.js, MongoDB",
+          "bullets": [
+            "Phát triển agent Kotlin gọn nhẹ sử dụng Coroutines để chạy nền, cho phép cài đặt APK im lặng, thực hiện tác vụ theo lịch và cập nhật OTA hoàn toàn tự động trên thiết bị nhận diện khuôn mặt chạy Android.",
+            "Xây dựng các dịch vụ nền duy trì liên tục để thu thập thông số thiết bị (CPU, RAM, bộ nhớ), truyền trạng thái thời gian thực qua WebSocket và ghi lại dữ liệu phân tích thiết bị.",
+            "Tích hợp với bảng điều khiển web (Next.js + Node.js) để kích hoạt cập nhật OTA, theo dõi tình trạng thiết bị và quản lý các thiết bị trực tuyến hoặc ngoại tuyến trên nhiều điểm triển khai."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skills",
+      "title": "Kỹ năng chuyên môn",
+      "entries": [
+        {
+          "title": "Phát triển mobile",
+          "subtitle": "Android (Kotlin, Java, Jetpack Compose), Flutter (Dart), React Native (TypeScript, Expo)"
+        },
+        {
+          "title": "Phát triển SDK mobile",
+          "subtitle": "Thiết kế API công khai, tính tương thích API, tích hợp với đối tác, native module"
+        },
+        {
+          "title": "Kiến trúc ứng dụng",
+          "subtitle": "Kiến trúc mô-đun, Clean Architecture, MVVM, Coroutines và Flow"
+        },
+        {
+          "title": "Hiệu năng và độ tin cậy trên mobile",
+          "subtitle": "Hiệu năng khi chạy, tương thích thiết bị, theo dõi lỗi crash"
+        },
+        {
+          "title": "Phát hành và kiếm tiền từ ứng dụng",
+          "subtitle": "Kiểm tra tích hợp tự động, phân tích dữ liệu, triển khai có kiểm soát, mua hàng trong app, quảng cáo"
+        }
+      ]
+    },
+    {
+      "id": "education",
+      "title": "Học vấn",
+      "entries": [
+        {
+          "title": "Đại học Bách khoa Hà Nội – HUST",
+          "subtitle": "Cử nhân Kỹ thuật Đa phương tiện (Chương trình tiên tiến)",
+          "date": "2021 – 2025",
+          "location": "Hà Nội, Việt Nam"
+        }
+      ]
+    },
+    {
+      "id": "certifications",
+      "title": "Chứng chỉ",
+      "entries": [
+        {
+          "title": "IELTS Academic - 7.5",
+          "subtitle": "Cấp bởi IDP Education Co., Ltd",
+          "date": "Tháng 9/2024"
+        }
+      ]
+    }
+  ]
+}

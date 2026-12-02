@@ -1,501 +1,363 @@
-/* Resume Page Styles */
-
-.resume-container-main {
-  position: relative;
+.resume-page {
+  --resume-muted: #b8b8b8;
+  --resume-line: rgb(128 128 128 / 32%);
+  --resume-surface: rgb(128 128 128 / 9%);
+  width: min(100% - 6rem, 62rem);
+  margin-inline: auto;
+  padding-block: clamp(2.25rem, 6vw, 5rem) 3rem;
+  color: var(--text-color);
 }
 
-/* Action Buttons */
-.resume-actions {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 1rem;
-  flex-direction: column;
+[data-theme="light"] .resume-page {
+  --resume-muted: #565656;
 }
 
-.resume-actions-group {
+.resume-hero h1 {
+  margin: 0;
+  font-size: clamp(2.5rem, 6.6vw, 4.75rem);
+  line-height: 1.08;
+  letter-spacing: -0.035em;
+  text-wrap: balance;
+}
+
+.resume-headline {
+  margin: 0 0 0.625rem;
+  font-size: 0.9375rem;
+  font-weight: 700;
+  color: var(--resume-muted);
+}
+
+.resume-summary {
+  max-width: 67ch;
+  margin: 1.25rem 0 0;
+  font-size: clamp(1rem, 1.4vw, 1.125rem);
+  line-height: 1.7;
+}
+
+.resume-contact,
+.resume-contents ul,
+.resume-entries {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.resume-contact {
   display: flex;
   flex-wrap: wrap;
-  gap: 14px;
-  justify-content: center;
-  align-items: center;
+  gap: 0.375rem 1.25rem;
+  margin-top: 1.125rem;
+  color: var(--resume-muted);
+  font-size: 0.9375rem;
 }
 
-/* Enhanced Download Button */
-.download-cv-btn {
-  position: relative;
-  background: var(--secondary-color);
-  color: var(--primary-color);
-  border: 2px solid var(--secondary-color);
-  padding: 12px 28px;
-  font-size: 1.05rem;
-  font-weight: 700;
-  border-radius: 4px;
-  text-transform: uppercase;
-  letter-spacing: 1.2px;
-  transition: all 0.2s ease;
-  min-height: 48px;
+.resume-contact a,
+.resume-contact li {
   display: inline-flex;
   align-items: center;
-  justify-content: center;
-  cursor: pointer;
-  touch-action: manipulation;
+  gap: 0.4375rem;
+  min-height: 1.75rem;
 }
 
-.download-cv-btn:hover {
-  background: transparent;
-  color: var(--secondary-color);
-  border-color: var(--secondary-color);
-  transform: translateY(-2px);
-  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.2);
+.resume-contact svg,
+.resume-action svg {
+  flex: 0 0 auto;
 }
 
-.download-cv-btn:active {
-  transform: translateY(0);
+.resume-page a {
+  text-underline-offset: 0.22em;
 }
 
-.download-cv-btn:disabled,
-.download-cv-btn:disabled:hover,
-.download-cv-btn:disabled:active {
-  opacity: 0.5;
-  cursor: not-allowed;
-  transform: none;
-  box-shadow: none;
-  background: transparent;
-  color: var(--secondary-color);
-}
-
-/* Fullscreen View Button */
-.resume-fullscreen-btn {
-  background: transparent;
-  color: var(--text-color);
-  border: 2px solid rgba(128, 128, 128, 0.4);
-  padding: 12px 24px;
-  font-size: 1.05rem;
-  font-weight: 600;
-  border-radius: 4px;
-  letter-spacing: 0.8px;
-  transition: all 0.2s ease;
-  min-height: 48px;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  cursor: pointer;
-  touch-action: manipulation;
-}
-
-.resume-fullscreen-btn:hover {
-  background: var(--secondary-color);
-  color: var(--primary-color);
-  border-color: var(--secondary-color);
-  transform: translateY(-2px);
-  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.2);
-}
-
-.resume-fullscreen-btn:active {
-  transform: translateY(0);
-}
-
-.resume-action-note {
-  margin-top: 0;
-  margin-bottom: 0;
-  color: var(--text-color-2);
-  font-size: 0.95rem;
-  max-width: 560px;
-  text-align: center;
-}
-
-/* Direct Document Stacking Layout */
-.resume-document-row {
-  margin-top: 1rem;
-}
-
-.cv-document-container {
-  display: flex;
-  flex-direction: column;
-  gap: 32px;
-  max-width: 880px;
-  margin: 0 auto;
-  width: 100%;
-}
-
-.cv-page-card {
-  position: relative;
-  background-color: #ffffff;
-  border: 1px solid rgba(128, 128, 128, 0.25);
-  border-radius: 8px;
-  overflow: hidden;
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.14);
-  cursor: pointer;
-  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
-  user-select: none;
-}
-
-.cv-page-card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.22);
-  border-color: var(--secondary-color);
-}
-
-.cv-page-card:focus-visible {
-  outline: 2px solid var(--secondary-color);
-  outline-offset: 4px;
-}
-
-.cv-page-card-header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 10px 18px;
-  background-color: var(--primary-color);
-  border-bottom: 1px solid rgba(128, 128, 128, 0.2);
-  transition: background-color 0.3s ease;
-}
-
-.cv-page-number {
-  font-family: 'Raleway', sans-serif;
-  font-size: 0.85rem;
-  font-weight: 700;
-  color: var(--secondary-color);
-  text-transform: uppercase;
-  letter-spacing: 1px;
-}
-
-.cv-page-expand-hint {
-  display: inline-flex;
-  align-items: center;
-  font-size: 0.85rem;
-  color: var(--text-color-2);
-  transition: color 0.2s ease;
-}
-
-.cv-page-card:hover .cv-page-expand-hint {
-  color: var(--secondary-color);
-}
-
-.cv-page-img-wrapper {
-  background-color: #ffffff;
-  width: 100%;
-}
-
-.cv-page-img {
-  display: block;
-  width: 100%;
-  height: auto;
-  image-rendering: auto;
-  -webkit-backface-visibility: hidden;
-  backface-visibility: hidden;
-  transform: translateZ(0);
-}
-
-/* Stale/Outdated Card */
-.cv-stale-card {
-  max-width: 800px;
-  margin: 0 auto;
-  padding: 2rem;
-  border-radius: 8px;
-  background: var(--primary-color);
-  border: 1px solid var(--secondary-color);
-  text-align: center;
-}
-
-.cv-stale-badge {
-  display: inline-block;
-  margin-bottom: 1rem;
-  padding: 0.35rem 0.75rem;
-  border-radius: 4px;
-  font-size: 0.78rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  color: var(--primary-color);
-  background: var(--secondary-color);
-}
-
-.cv-stale-card h2 {
-  margin-bottom: 0.8rem;
-  color: var(--text-color);
-}
-
-.cv-stale-card p {
-  margin-bottom: 1rem;
-  color: var(--text-color-2);
-}
-
-.cv-stale-meta {
-  margin-top: 1rem;
-  font-size: 0.9rem;
-  color: var(--text-color-2);
-  font-style: italic;
-}
-
-.cv-stale-contact-link {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  margin-top: 0.3rem;
-  padding: 0.55rem 1.1rem;
-  border-radius: 4px;
+.resume-contact a,
+.resume-contents a,
+.resume-entry h3 a {
   text-decoration: none;
-  font-weight: 600;
-  color: var(--secondary-color);
-  border: 1px solid var(--secondary-color);
-  transition: all 0.2s ease;
-  min-height: 44px;
-  touch-action: manipulation;
 }
 
-.cv-stale-contact-link:hover {
-  color: var(--primary-color);
-  background: var(--secondary-color);
+.resume-contact a:hover,
+.resume-contents a:hover,
+.resume-entry h3 a:hover {
+  text-decoration: underline;
 }
 
-/* Resume info styling */
-.resume-info {
-  color: var(--text-color-2);
-  font-size: 0.9rem;
-  font-style: italic;
-  margin-bottom: 0;
-}
-
-/* =========================================
-   Fullscreen Lightbox Modal Overlay
-   ========================================= */
-.cv-lightbox-backdrop {
-  position: fixed;
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  width: 100vw;
-  height: 100vh;
-  z-index: 100000;
-  background: rgba(8, 8, 8, 0.94);
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
+.resume-actions {
   display: flex;
-  flex-direction: column;
-  animation: cvFadeIn 0.2s ease;
+  flex-wrap: wrap;
+  gap: 0.625rem;
+  margin-top: 1.5rem;
 }
 
-@keyframes cvFadeIn {
-  from { opacity: 0; }
-  to { opacity: 1; }
-}
-
-/* Lightbox Topbar */
-.cv-lightbox-topbar {
-  height: 60px;
-  min-height: 60px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 0 20px;
-  padding-left: max(20px, env(safe-area-inset-left));
-  padding-right: max(20px, env(safe-area-inset-right));
-  background: rgba(15, 15, 15, 0.85);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
-  z-index: 10;
-}
-
-.cv-lightbox-info {
-  display: flex;
-  align-items: center;
-}
-
-.cv-lightbox-page-indicator {
-  color: #f1f1f1;
-  font-weight: 600;
-  font-size: 0.95rem;
-  letter-spacing: 0.5px;
-}
-
-.cv-lightbox-controls {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-}
-
-.cv-lightbox-btn {
-  background: rgba(255, 255, 255, 0.1);
-  color: #f1f1f1;
-  border: 1px solid rgba(255, 255, 255, 0.15);
-  height: 38px;
-  min-width: 38px;
-  padding: 0 10px;
-  border-radius: 4px;
+.resume-action {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  font-size: 0.9rem;
-  font-weight: 500;
-  cursor: pointer;
-  transition: all 0.15s ease;
+  gap: 0.625rem;
+  min-height: 3rem;
+  padding: 0.625rem 1.125rem;
+  border: 1px solid var(--resume-line);
+  border-radius: 0.5rem;
+  background: transparent;
+  color: var(--text-color);
+  font-weight: 700;
+  text-decoration: none;
   touch-action: manipulation;
 }
 
-.cv-lightbox-btn:hover:not(:disabled) {
-  background: rgba(255, 255, 255, 0.25);
-  color: #ffffff;
-  border-color: rgba(255, 255, 255, 0.35);
+.resume-action:not(.resume-action-primary):hover,
+.resume-action[aria-expanded="true"] {
+  background: var(--resume-surface);
+  border-color: var(--text-color);
 }
 
-.cv-lightbox-btn:disabled {
-  opacity: 0.35;
-  cursor: not-allowed;
+.resume-action-primary,
+.resume-action-primary:hover {
+  border-color: var(--text-color);
+  background: var(--text-color);
+  color: var(--bg-color);
 }
 
-.cv-lightbox-btn.cv-lightbox-close {
-  background: rgba(220, 53, 69, 0.25);
-  border-color: rgba(220, 53, 69, 0.4);
-  color: #ff6b6b;
-  margin-left: 6px;
+.resume-action-primary:hover {
+  opacity: 0.85;
 }
 
-.cv-lightbox-btn.cv-lightbox-close:hover {
-  background: rgba(220, 53, 69, 0.8);
-  color: #ffffff;
+.resume-contents {
+  margin-top: clamp(1.75rem, 4vw, 3rem);
+  border-top: 1px solid var(--resume-line);
 }
 
-/* Lightbox Navigation Arrows */
-.cv-lightbox-nav {
-  position: fixed;
-  top: 50%;
-  transform: translateY(-50%);
-  z-index: 20;
-  background: rgba(20, 20, 20, 0.65);
-  color: #ffffff;
-  border: 1px solid rgba(255, 255, 255, 0.2);
-  width: 50px;
-  height: 50px;
-  border-radius: 50%;
+.resume-contents ul {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: clamp(1rem, 3vw, 2rem);
+  padding-block: 0.5rem;
+}
+
+.resume-contents a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  font-size: 0.9375rem;
+  font-weight: 700;
+}
+
+.resume-section {
+  display: grid;
+  grid-template-columns: minmax(9rem, 0.28fr) minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(1rem, 4vw, 3rem);
+  padding-block: clamp(1.5rem, 4vw, 2.5rem);
+  border-top: 1px solid var(--resume-line);
+  scroll-margin-top: 5rem;
+}
+
+.resume-section h2 {
+  margin: 0;
+  font-size: clamp(1.5rem, 2.8vw, 2rem);
+  line-height: 1.18;
+}
+
+.resume-entry + .resume-entry {
+  margin-top: 1.5rem;
+}
+
+.resume-entry-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.25rem 1rem;
+}
+
+.resume-entry h3 {
+  margin: 0;
+  font: inherit;
+  font-size: 1.0625rem;
+  font-weight: 750;
+}
+
+.resume-entry h3 a svg {
+  margin-inline-start: 0.25em;
+  color: var(--resume-muted);
+  font-size: 0.68em;
+}
+
+.resume-entry-heading p {
+  margin: 0.1875rem 0 0;
+  color: var(--resume-muted);
+  line-height: 1.55;
+}
+
+.resume-entry-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.125rem 0.75rem;
+  color: var(--resume-muted);
+  font-size: 0.875rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.resume-bullets {
+  list-style: disc;
+  max-width: 70ch;
+  margin: 0.625rem 0 0;
+  padding-inline-start: 1.125rem;
+  line-height: 1.65;
+}
+
+.resume-bullets li + li {
+  margin-top: 0.25rem;
+}
+
+.resume-updated {
+  margin: 0;
+  padding-top: 1rem;
+  border-top: 1px solid var(--resume-line);
+  color: var(--resume-muted);
+  font-size: 0.875rem;
+}
+
+.resume-stale {
+  padding-bottom: 2rem;
+}
+
+.resume-stale .resume-action {
+  margin-top: 1.25rem;
+}
+
+.resume-pdf {
+  margin-top: 1.25rem;
+  border: 1px solid var(--resume-line);
+  border-radius: 0.75rem;
+  background: var(--resume-surface);
+}
+
+.resume-pdf-header {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.75rem 1rem;
+}
+
+.resume-pdf-header h2 {
+  margin: 0;
+  font-size: 1.375rem;
+  scroll-margin-top: 5rem;
+}
+
+.resume-pdf-header a {
+  display: inline-block;
+  padding-block: 0.375rem;
+  color: var(--resume-muted);
+  font-size: 0.875rem;
+}
+
+.resume-pdf-header a svg {
+  margin-inline-start: 0.25rem;
+  font-size: 0.7em;
+}
+
+.resume-pdf-controls {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.5rem;
+  padding: 0.375rem 0.625rem;
+  border-block: 1px solid var(--resume-line);
+}
+
+.resume-pdf-control-group {
   display: flex;
   align-items: center;
-  justify-content: center;
-  font-size: 1.2rem;
-  cursor: pointer;
-  transition: all 0.2s ease;
-  backdrop-filter: blur(8px);
-  -webkit-backdrop-filter: blur(8px);
+  gap: 0.125rem;
+}
+
+.resume-pdf-control-group button,
+.resume-pdf-close {
+  display: inline-grid;
+  place-items: center;
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+  padding: 0.25rem;
+  border: 0;
+  border-radius: 0.375rem;
+  background: transparent;
+  color: var(--text-color);
+  font-size: 0.875rem;
   touch-action: manipulation;
 }
 
-.cv-lightbox-nav:hover {
-  background: rgba(255, 255, 255, 0.25);
-  color: #ffffff;
-  transform: translateY(-50%) scale(1.08);
+.resume-pdf-control-group button:not(:disabled):hover,
+.resume-pdf-close:hover {
+  background: var(--resume-surface);
 }
 
-.cv-lightbox-prev {
-  left: 20px;
-  left: max(20px, env(safe-area-inset-left));
-}
-
-.cv-lightbox-next {
-  right: 20px;
-  right: max(20px, env(safe-area-inset-right));
-}
-
-/* Lightbox Viewport & Image */
-.cv-lightbox-viewport {
-  flex: 1;
-  overflow: auto;
-  display: flex;
-  justify-content: center;
-  align-items: flex-start;
-  padding: 32px 20px;
-  padding-bottom: max(32px, env(safe-area-inset-bottom));
-  cursor: zoom-out;
-}
-
-.cv-lightbox-content {
-  max-width: 900px;
-  width: 100%;
-  background: #ffffff;
-  border-radius: 6px;
-  box-shadow: 0 16px 48px rgba(0, 0, 0, 0.75);
-  overflow: hidden;
+.resume-pdf-control-group button:disabled {
+  color: var(--resume-muted);
   cursor: default;
+  opacity: 0.55;
 }
 
-.cv-lightbox-img {
-  display: block;
-  width: 100%;
-  height: auto;
+.resume-pdf-control-group .resume-pdf-fit:disabled {
+  opacity: 1;
 }
 
-/* Responsive adjustments */
-@media (max-width: 768px) {
-  .download-cv-btn,
-  .resume-fullscreen-btn {
-    width: 100%;
-    max-width: 320px;
-    padding: 10px 20px;
-    font-size: 0.95rem;
+.resume-pdf-page-count,
+.resume-pdf-fit {
+  min-width: 4rem;
+  padding-inline: 0.25rem;
+  text-align: center;
+  white-space: nowrap;
+  font-size: 0.875rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.resume-pdf-viewport {
+  max-height: 72vh;
+  overflow: auto;
+  overscroll-behavior-x: contain;
+  scrollbar-gutter: stable;
+}
+
+.resume-pdf-paper {
+  width: max-content;
+  margin-inline: auto;
+  color: #131313;
+}
+
+.resume-pdf-message {
+  max-width: 60ch;
+  margin: 0;
+  padding: 1rem;
+  color: var(--resume-muted);
+}
+
+.resume-pdf-paper .resume-pdf-message {
+  color: #565656;
+}
+
+@media (max-width: 767px) {
+  .resume-page {
+    width: min(100% - 2rem, 40rem);
+    padding-top: 1rem;
   }
 
-  .cv-document-container {
-    gap: 20px;
+  .resume-section {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1rem;
   }
 
-  .cv-page-card {
-    border-radius: 6px;
-  }
-
-  .cv-page-card-header {
-    padding: 8px 12px;
-  }
-
-  .cv-lightbox-topbar {
-    height: 52px;
-    min-height: 52px;
-    padding: 0 12px;
-  }
-
-  .cv-lightbox-controls {
-    gap: 4px;
-  }
-
-  .cv-lightbox-btn {
-    height: 36px;
-    min-width: 36px;
-    padding: 0 8px;
-    font-size: 0.82rem;
-  }
-
-  .cv-lightbox-zoom-reset {
-    display: none;
-  }
-
-  .cv-lightbox-nav {
-    width: 42px;
-    height: 42px;
-    font-size: 1rem;
-    background: rgba(10, 10, 10, 0.75);
-  }
-
-  .cv-lightbox-prev {
-    left: 8px;
-  }
-
-  .cv-lightbox-next {
-    right: 8px;
-  }
-
-  .cv-lightbox-viewport {
-    padding: 16px 8px;
+  .resume-contents ul {
+    column-gap: 1.125rem;
   }
 }
 
-@media (max-width: 576px) {
-  .resume-actions-group {
-    flex-direction: column;
-    width: 100%;
+@media (max-width: 374px) {
+  .resume-action {
+    padding-inline: 0.75rem;
   }
 
-  .download-cv-btn,
-  .resume-fullscreen-btn {
-    max-width: 100%;
-    width: 100%;
+  .resume-pdf-controls {
+    justify-content: center;
   }
 }

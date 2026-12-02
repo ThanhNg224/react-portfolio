@@ -33,15 +33,14 @@ Note: `pnpm run dev` does not work here because this project has no `dev` script
 
 This project checks a centralized CV config to decide if CV is fresh.
 
-- If older than ~60 days: resume preview is hidden and home download button is disabled.
+- If older than ~60 days, the web CV and PDF actions are hidden on the resume page and the home download button is disabled.
 - If you update the CV file but forget to update `CV_UPDATE_DATE`, the UI may treat it as outdated and not show it.
 
 When updating CV:
 
-1. Replace the CV file in `public/`
-2. Update `src/config/cv.js`:
-- `CV_FILE_NAME`
-- `CV_UPDATE_DATE`
+1. Replace the original English PDF in `public/`.
+2. Update the web CV in `src/pages/resume/content.en.json` and `src/pages/resume/content.vi.json` to match the new PDF.
+3. Set `CV_UPDATE_DATE` in `src/config/cv.js`. Update `CV_FILE_NAME` if the filename changed.
 
 Accepted date formats:
 
