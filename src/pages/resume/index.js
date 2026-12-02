@@ -1,8 +1,8 @@
-import React, { Component, Suspense, lazy, useEffect, useRef, useState } from "react";
+import React, { Component, Suspense, lazy, useEffect } from "react";
 import { Helmet, HelmetProvider } from "react-helmet-async";
 import { useTranslation } from "react-i18next";
-import { FaDownload, FaExternalLinkAlt, FaFilePdf, FaGithub, FaMapMarkerAlt, FaPhoneAlt, FaRegEnvelope, FaTimes } from "react-icons/fa";
-import { Link } from "react-router-dom";
+import { FaAlignLeft, FaDownload, FaExternalLinkAlt, FaFilePdf, FaGithub, FaMapMarkerAlt, FaPhoneAlt, FaRegEnvelope } from "react-icons/fa";
+import { Link, useLocation, useNavigate } from "react-router-dom";
 import { CV_FILE_NAME, CV_UPDATE_DATE, getCvPublicUrl } from "../../config/cv";
 import { contactConfig, socialprofils } from "../../content_option";
 import { isCvFresh } from "../../utils/cvFreshness";
@@ -13,8 +13,7 @@ import "./style.css";
 const PdfViewer = lazy(() => import("./PdfViewer"));
 const PAGE_URL = "https://thanhng224.github.io/react-portfolio/resume";
 const PREVIEW_IMAGE = "https://thanhng224.github.io/react-portfolio/images/my_image_low_res.jpg?v=1";
-const PDF_PANEL_ID = "resume-pdf";
-const PDF_HEADING_ID = "resume-pdf-title";
+const TEXT_VIEW_HASH = "#resume-text";
 
 class PdfViewerBoundary extends Component {
   state = { failed: false };
@@ -53,24 +52,73 @@ function ResumeEntry({ entry }) {
   );
 }
 
+function ReadableResume({ content, sectionsLabel, search }) {
+  const { name, headline, summary, location, sections } = content;
+  return (
+    <>
+      <div className="resume-hero">
+        <h2>{name}</h2>
+        <p className="resume-headline">{headline}</p>
+        <p className="resume-summary">{summary}</p>
+        <ul className="resume-contact">
+          <li><FaMapMarkerAlt aria-hidden="true" /> {location}</li>
+          <li>
+            <a href={`tel:+84${contactConfig.YOUR_FONE.replace(/^0|\s/g, "")}`}>
+              <FaPhoneAlt aria-hidden="true" /> {contactConfig.YOUR_FONE}
+            </a>
+          </li>
+          <li>
+            <a href={`mailto:${contactConfig.YOUR_EMAIL}`}>
+              <FaRegEnvelope aria-hidden="true" /> {contactConfig.YOUR_EMAIL}
+            </a>
+          </li>
+          <li><a href={socialprofils.github}><FaGithub aria-hidden="true" /> GitHub</a></li>
+        </ul>
+      </div>
+      <nav className="resume-contents" aria-label={sectionsLabel}>
+        <ul>
+          {sections.map(({ id, title }) => (
+            <li key={id}><Link to={{ search, hash: `#resume-${id}` }}>{title}</Link></li>
+          ))}
+        </ul>
+      </nav>
+      {sections.map(({ id, title, entries }) => (
+        <section key={id} id={`resume-${id}`} className="resume-section" aria-labelledby={`resume-${id}-title`} tabIndex={-1}>
+          <h2 id={`resume-${id}-title`}>{title}</h2>
+          <ul className="resume-entries">
+            {entries.map((entry) => <ResumeEntry key={entry.title} entry={entry} />)}
+          </ul>
+        </section>
+      ))}
+    </>
+  );
+}
+
 export const Resume = () => {
   const { t, i18n } = useTranslation();
+  const { search, hash, key: locationKey } = useLocation();
+  const navigate = useNavigate();
   const content = i18n.resolvedLanguage === "vi" ? vietnameseContent : englishContent;
-  const { name, headline, summary, location, sections } = content;
   const isCvUpToDate = isCvFresh(CV_UPDATE_DATE);
   const cvUrl = getCvPublicUrl();
-  const [showPdf, setShowPdf] = useState(false);
-  const pdfButton = useRef(null);
-  const pdfHeading = useRef(null);
+  const linkedSection = content.sections.find(({ id }) => hash === `#resume-${id}`)?.id;
+  const showText = hash === TEXT_VIEW_HASH || Boolean(linkedSection);
 
   useEffect(() => {
-    if (showPdf && isCvUpToDate) pdfHeading.current?.focus();
-  }, [showPdf, isCvUpToDate]);
+    if (!isCvUpToDate || !linkedSection) return;
+    const frame = window.requestAnimationFrame(() => {
+      const section = document.getElementById(`resume-${linkedSection}`);
+      section?.focus({ preventScroll: true });
+      section?.scrollIntoView();
+    });
+    return () => window.cancelAnimationFrame(frame);
+  }, [isCvUpToDate, linkedSection, locationKey]);
 
-  const closePdf = () => {
-    setShowPdf(false);
-    pdfButton.current?.focus();
-  };
+  const openPdfLink = (
+    <a className="resume-pdf-external-link" href={cvUrl} target="_blank" rel="noopener noreferrer">
+      {t("resume.openInNewTab")} <FaExternalLinkAlt aria-hidden="true" />
+    </a>
+  );
 
   const title = `${t("resume.title")} | ${t("meta.title")}`;
   const description = t("resume.description");
@@ -95,34 +143,17 @@ export const Resume = () => {
 
         {isCvUpToDate ? (
           <>
-            <header className="resume-hero">
-              <p className="resume-headline">{headline}</p>
-              <h1>{name}</h1>
-              <p className="resume-summary">{summary}</p>
-              <ul className="resume-contact">
-                <li><FaMapMarkerAlt aria-hidden="true" /> {location}</li>
-                <li>
-                  <a href={`tel:+84${contactConfig.YOUR_FONE.replace(/^0|\s/g, "")}`}>
-                    <FaPhoneAlt aria-hidden="true" /> {contactConfig.YOUR_FONE}
-                  </a>
-                </li>
-                <li>
-                  <a href={`mailto:${contactConfig.YOUR_EMAIL}`}>
-                    <FaRegEnvelope aria-hidden="true" /> {contactConfig.YOUR_EMAIL}
-                  </a>
-                </li>
-                <li><a href={socialprofils.github}><FaGithub aria-hidden="true" /> GitHub</a></li>
-              </ul>
+            <header className="resume-header">
+              <h1>{t("resume.title")}</h1>
               <div className="resume-actions">
                 <button
-                  ref={pdfButton}
                   type="button"
                   className="resume-action"
-                  aria-expanded={showPdf}
-                  aria-controls={PDF_PANEL_ID}
-                  onClick={() => setShowPdf((visible) => !visible)}
+                  aria-controls="resume-content"
+                  onClick={() => navigate({ search, hash: showText ? "" : TEXT_VIEW_HASH }, { replace: true })}
                 >
-                  <FaFilePdf aria-hidden="true" /> {t(showPdf ? "resume.hidePdf" : "resume.viewPdf")}
+                  {showText ? <FaFilePdf aria-hidden="true" /> : <FaAlignLeft aria-hidden="true" />}
+                  {t(showText ? "resume.viewPdf" : "resume.readText")}
                 </button>
                 <a className="resume-action resume-action-primary" href={cvUrl} download={CV_FILE_NAME}>
                   <FaDownload aria-hidden="true" /> {t("resume.downloadCV")}
@@ -130,44 +161,24 @@ export const Resume = () => {
               </div>
             </header>
 
-            <div id={PDF_PANEL_ID} hidden={!showPdf}>
-              {showPdf && (
-                <section className="resume-pdf" aria-labelledby={PDF_HEADING_ID}>
-                  <div className="resume-pdf-header">
-                    <div>
-                      <h2 ref={pdfHeading} id={PDF_HEADING_ID} tabIndex={-1}>{t("resume.pdfTitle")}</h2>
-                      <a href={cvUrl} target="_blank" rel="noopener noreferrer">
-                        {t("resume.openInNewTab")} <FaExternalLinkAlt aria-hidden="true" />
-                      </a>
+            <div id="resume-content">
+              {showText ? (
+                <ReadableResume content={content} sectionsLabel={t("resume.contents")} search={search} />
+              ) : (
+                <section className="resume-pdf" aria-label={t("resume.pdfTitle")}>
+                  <PdfViewerBoundary fallback={
+                    <div className="resume-pdf-message" role="status">
+                      <p>{t("resume.pdfError")}</p>
+                      {openPdfLink}
                     </div>
-                    <button type="button" className="resume-pdf-close" onClick={closePdf} aria-label={t("resume.closePdf")}>
-                      <FaTimes aria-hidden="true" />
-                    </button>
-                  </div>
-                  <PdfViewerBoundary fallback={<p className="resume-pdf-message" role="status">{t("resume.pdfError")}</p>}>
+                  }>
                     <Suspense fallback={<p className="resume-pdf-message" role="status">{t("resume.pdfLoading")}</p>}>
-                      <PdfViewer url={cvUrl} />
+                      <PdfViewer url={cvUrl} openPdfLink={openPdfLink} />
                     </Suspense>
                   </PdfViewerBoundary>
                 </section>
               )}
             </div>
-
-            <nav className="resume-contents" aria-label={t("resume.contents")}>
-              <ul>
-                {sections.map(({ id, title: sectionTitle }) => (
-                  <li key={id}><a href={`#resume-${id}`}>{sectionTitle}</a></li>
-                ))}
-              </ul>
-            </nav>
-            {sections.map(({ id, title: sectionTitle, entries }) => (
-              <section key={id} id={`resume-${id}`} className="resume-section" aria-labelledby={`resume-${id}-title`}>
-                <h2 id={`resume-${id}-title`}>{sectionTitle}</h2>
-                <ul className="resume-entries">
-                  {entries.map((entry) => <ResumeEntry key={entry.title} entry={entry} />)}
-                </ul>
-              </section>
-            ))}
           </>
         ) : (
           <header className="resume-hero resume-stale">

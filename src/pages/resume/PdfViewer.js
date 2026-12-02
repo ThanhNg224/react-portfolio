@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { Document, Page, pdfjs } from "react-pdf";
-import { FaChevronLeft, FaChevronRight, FaMinus, FaPlus } from "react-icons/fa";
+import { FaMinus, FaPlus } from "react-icons/fa";
 import "react-pdf/dist/Page/AnnotationLayer.css";
 import "react-pdf/dist/Page/TextLayer.css";
 
@@ -10,17 +10,17 @@ pdfjs.GlobalWorkerOptions.workerSrc = new URL(
   import.meta.url,
 ).toString();
 
-const MAX_PAGE_WIDTH = 760;
+const MAX_PAGE_WIDTH = 816;
 const ZOOM_STEP = 25;
 const FIT_ZOOM = 100;
 const MAX_ZOOM = 200;
 
-export default function PdfViewer({ url }) {
+export default function PdfViewer({ url, openPdfLink }) {
   const { t, i18n } = useTranslation();
   const viewport = useRef(null);
   const [availableWidth, setAvailableWidth] = useState(0);
   const [pageCount, setPageCount] = useState(0);
-  const [pageNumber, setPageNumber] = useState(1);
+  const [firstPageSettled, setFirstPageSettled] = useState(false);
   const [zoom, setZoom] = useState(FIT_ZOOM);
 
   useEffect(() => {
@@ -32,41 +32,17 @@ export default function PdfViewer({ url }) {
     return () => observer.disconnect();
   }, []);
 
-  const goToPage = (step) => {
-    setPageNumber((page) => page + step);
-    viewport.current.scrollTop = 0;
-    viewport.current.scrollLeft = 0;
-  };
-
   const pageWidth = Math.floor(Math.min(availableWidth, MAX_PAGE_WIDTH) * zoom / 100);
+  const renderablePages = firstPageSettled ? pageCount : Math.min(pageCount, 1);
+  const pixelRatio = Math.min(window.devicePixelRatio || 1, 2 * FIT_ZOOM / zoom);
+  const settleFirstPage = () => setFirstPageSettled(true);
   const loading = <p className="resume-pdf-message" role="status" lang={i18n.resolvedLanguage}>{t("resume.pdfLoading")}</p>;
   const error = <p className="resume-pdf-message" role="status" lang={i18n.resolvedLanguage}>{t("resume.pdfError")}</p>;
 
   return (
     <>
-      {pageCount > 0 && (
-        <div className="resume-pdf-controls">
-          <div className="resume-pdf-control-group" role="group" aria-label={t("resume.pdfPages")}>
-            <button
-              type="button"
-              aria-label={t("resume.previousPage")}
-              disabled={pageNumber === 1}
-              onClick={() => goToPage(-1)}
-            >
-              <FaChevronLeft aria-hidden="true" />
-            </button>
-            <span className="resume-pdf-page-count" role="status">
-              {t("resume.pageCount", { current: pageNumber, total: pageCount })}
-            </span>
-            <button
-              type="button"
-              aria-label={t("resume.nextPage")}
-              disabled={pageNumber === pageCount}
-              onClick={() => goToPage(1)}
-            >
-              <FaChevronRight aria-hidden="true" />
-            </button>
-          </div>
+      <div className="resume-pdf-controls">
+        {pageCount > 0 && (
           <div className="resume-pdf-control-group" role="group" aria-label={t("resume.pdfZoom")}>
             <button
               type="button"
@@ -94,8 +70,9 @@ export default function PdfViewer({ url }) {
               <FaPlus aria-hidden="true" />
             </button>
           </div>
-        </div>
-      )}
+        )}
+        {openPdfLink}
+      </div>
       <div
         ref={viewport}
         className="resume-pdf-viewport"
@@ -110,16 +87,22 @@ export default function PdfViewer({ url }) {
           externalLinkTarget="_blank"
           onLoadSuccess={({ numPages }) => setPageCount(numPages)}
         >
-          {pageWidth > 0 && (
-            <div lang="en">
-              <Page
-                className="resume-pdf-paper"
-                pageNumber={pageNumber}
-                width={pageWidth}
-                devicePixelRatio={Math.min(window.devicePixelRatio || 1, 2)}
-                loading={loading}
-                error={error}
-              />
+          {pageWidth > 0 && renderablePages > 0 && (
+            <div className="resume-pdf-pages" lang="en">
+              {Array.from({ length: renderablePages }, (_, index) => (
+                <Page
+                  key={index + 1}
+                  className="resume-pdf-paper"
+                  pageNumber={index + 1}
+                  width={pageWidth}
+                  devicePixelRatio={pixelRatio}
+                  loading={loading}
+                  error={error}
+                  onRenderSuccess={index === 0 ? settleFirstPage : undefined}
+                  onRenderError={index === 0 ? settleFirstPage : undefined}
+                  onLoadError={index === 0 ? settleFirstPage : undefined}
+                />
+              ))}
             </div>
           )}
         </Document>
