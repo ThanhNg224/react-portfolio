@@ -24,8 +24,7 @@ const dataportfolio = [
     height: 964,
     description:
       "Android kiosk for Viettel that verifies IDs and passports using MRZ OCR, NFC chip reading, and face matching. It integrates digital signing and VNPAY sandbox QR payments.",
-    link: "https://github.com/ThanhNg224/Viettel",
-    isPrivate: true,
+    link: "https://github.com/ThanhNg224/Viettel_Demo",
   },
   {
     id: "fileRecovery",
@@ -40,7 +39,6 @@ const dataportfolio = [
     description:
       "Android OTA agent and monitoring dashboard for SunGroup’s SunWorld face terminals, with device telemetry, real-time status, and remote APK updates.",
     link: "https://github.com/ThanhNg224/device_management_full",
-    isPrivate: true,
   },
   {
     id: "coffeeShop",
@@ -49,8 +47,7 @@ const dataportfolio = [
     height: 450,
     description:
       "Coffee Shop Website & Android App – Full‐stack project (ReactJS/NodeJS/MySQL + React Native) with user/admin roles, product browsing, and feedback systems.",
-    link: "https://github.com/ThanhNg224/CoffeeShopProject",
-    isPrivate: true,
+    link: "https://github.com/ThanhNg224/CoffeeShop_Website-AndroidApp",
   },
   {
     id: "raincaster",
@@ -60,7 +57,6 @@ const dataportfolio = [
     description:
       "Raincaster – Real‐time weather forecasting platform with SVM model in Flask backend and ReactJS front end, focused on advanced rainfall prediction.",
     link: "https://github.com/ThanhNg224/Raincaster",
-    isPrivate: true,
   },
   {
     id: "dsoft",
@@ -70,7 +66,6 @@ const dataportfolio = [
     description:
       "DSoft is a Flutter-based spa & wellness management app that streamlines operations from bookings and staff scheduling to inventory, payments, and business analytics.",
     link: "https://github.com/ThanhNg224/DSoft",
-    isPrivate: true,
   },
   {
     id: "github",
