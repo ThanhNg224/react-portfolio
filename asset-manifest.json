@@ -1,11 +1,15 @@
 {
   "files": {
-    "main.css": "/react-portfolio/static/css/main.8ba3de03.css",
-    "main.js": "/react-portfolio/static/js/main.147bb17a.js",
+    "main.css": "/react-portfolio/static/css/main.d8e9b05c.css",
+    "main.js": "/react-portfolio/static/js/main.ea714402.js",
+    "static/css/652.5544803a.chunk.css": "/react-portfolio/static/css/652.5544803a.chunk.css",
+    "static/js/652.2027d644.chunk.js": "/react-portfolio/static/js/652.2027d644.chunk.js",
+    "static/js/736.54db26e2.chunk.js": "/react-portfolio/static/js/736.54db26e2.chunk.js",
+    "static/media/pdf.worker.min.mjs": "/react-portfolio/static/media/pdf.worker.min.c7ba5f2f9136b42ad168.mjs",
     "index.html": "/react-portfolio/index.html"
   },
   "entrypoints": [
-    "static/css/main.8ba3de03.css",
-    "static/js/main.147bb17a.js"
+    "static/css/main.d8e9b05c.css",
+    "static/js/main.ea714402.js"
   ]
 }
