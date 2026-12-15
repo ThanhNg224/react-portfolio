@@ -7,20 +7,20 @@
     "contact": "Liên hệ"
   },
   "social": {
-    "followMe": "Theo dõi"
+    "followMe": "Mạng xã hội"
   },
   "home": {
-    "title": "Mình là Phúc Thành",
+    "title": "Chào bạn, mình là Phúc Thành",
     "animated": {
       "first": "Lập trình viên mobile",
-      "second": "Ứng dụng đa nền tảng và SDK",
-      "third": "Phần mềm cho thiết bị"
+      "second": "Phát triển ứng dụng và SDK",
+      "third": "Tích hợp thiết bị Android"
     },
-    "description": "Mình làm mobile ở Hà Nội. Ngoài viết ứng dụng đa nền tảng và SDK, mình còn làm phần mềm cho kiosk và công cụ web để theo dõi, cập nhật thiết bị từ xa.",
-    "cvOutdatedHint": "Mình đang cập nhật CV. Bạn có thể nhắn mình để xin bản mới nhất.",
+    "description": "Mình phát triển ứng dụng di động và SDK tại Hà Nội. Mình cũng viết phần mềm cho kiosk Android và xây dựng công cụ web để quản lý, cập nhật thiết bị từ xa.",
+    "cvOutdatedHint": "Nếu cần CV mới nhất, bạn có thể nhắn mình.",
     "buttons": {
       "portfolio": "Xem dự án",
-      "about": "Về mình",
+      "about": "Giới thiệu",
       "resume": "Xem CV",
       "contact": "Liên hệ",
       "downloadCV": "Tải CV"
@@ -28,19 +28,19 @@
   },
   "about": {
     "title": "Giới thiệu",
-    "personalTitle": "Về mình",
-    "personalDescription": "Mình từng làm ứng dụng với Flutter, React Native và Android. Trong bộ mẫu SDK cho Expo, mình viết phần native bằng Kotlin cho Android và Swift cho iOS. Mình tốt nghiệp ngành Kỹ thuật Đa phương tiện ở Đại học Bách khoa Hà Nội.\n\nHiện mình làm SDK eKYC cho ứng dụng ngân hàng tại Kalapa, trong đó có các dự án tích hợp với Shinhan Bank và VPBank. Mình viết app mẫu để đối tác chạy thử SDK và đội QA kiểm tra nội bộ. Khi phát sinh vấn đề về tương thích thiết bị hay hiệu năng, mình làm việc trực tiếp với đội kỹ thuật của đối tác.\n\nTrước đó, ở eUp Group, mình làm phiên bản Android của HeyJapan, ứng dụng học tiếng Nhật có hơn 10 triệu người học trên thế giới. Mình phát triển phần bài học và bài tập, tích hợp quảng cáo, mua hàng trong app và theo dõi số liệu khi ra mắt tính năng mới.\n\nMình từng làm phần mềm cho kiosk xác minh danh tính và thiết bị nhận diện khuôn mặt dùng để chấm công, kiểm soát ra vào. Mình cũng tham gia làm bảng điều khiển trên web để theo dõi và cập nhật các thiết bị này từ xa.",
+    "personalTitle": "Đôi nét về mình",
+    "personalDescription": "Hiện mình phát triển SDK eKYC cho ngân hàng số tại Kalapa. Với các dự án tích hợp cho Shinhan Bank và VPBank, mình viết ứng dụng mẫu để đối tác thử SDK, hỗ trợ kiểm thử nội bộ và cùng đội kỹ thuật của đối tác xử lý các vấn đề về hiệu năng, tương thích thiết bị.\n\nTrước đó, mình làm phiên bản Android của HeyJapan, ứng dụng học tiếng Nhật có hơn 10 triệu người học trên thế giới. Mình phát triển các tính năng bài học và bài tập, tích hợp quảng cáo và mua hàng trong ứng dụng, rồi theo dõi số liệu khi phát hành tính năng mới.\n\nMình cũng từng viết phần mềm cho kiosk xác minh danh tính và thiết bị nhận diện khuôn mặt dùng để chấm công, kiểm soát ra vào. Để đội vận hành không phải thao tác trên từng máy, mình tham gia xây dựng bảng điều khiển web để theo dõi và cập nhật thiết bị từ xa.\n\nNgoài Android, mình từng làm ứng dụng với Flutter và React Native. Với bộ mẫu SDK cho Expo, mình viết phần tích hợp Android bằng Kotlin và iOS bằng Swift. Mình tốt nghiệp ngành Kỹ thuật Đa phương tiện tại Đại học Bách khoa Hà Nội.",
     "sections": {
       "education": "Học vấn",
       "certifications": "Chứng chỉ",
       "workTimeline": "Kinh nghiệm làm việc",
       "skills": "Kỹ năng",
-      "services": "Mình làm gì"
+      "services": "Những mảng mình làm"
     },
     "education": [
       {
-        "institution": "Đại học Bách Khoa Hà Nội (HUST)",
-        "degree": "Cử nhân Kỹ thuật Đa phương tiện (Chương trình Tiên tiến)",
+        "institution": "Đại học Bách khoa Hà Nội (HUST)",
+        "degree": "Cử nhân Kỹ thuật Đa phương tiện (chương trình tiên tiến)",
         "period": "10/2021 – 08/2025"
       }
     ],
@@ -63,92 +63,92 @@
         "date": "04/2025 – 05/2026"
       },
       {
-        "jobtitle": "Lập trình viên full-stack, chủ yếu làm mobile",
+        "jobtitle": "Lập trình viên full-stack (tập trung vào mobile)",
         "where": "ATIN – Advanced Technology Innovations (Hà Nội)",
         "date": "03/2024 – 04/2025"
       },
       {
-        "jobtitle": "Thực tập C++",
+        "jobtitle": "Thực tập sinh C++",
         "where": "FPT Software (Hà Nội)",
         "date": "10/2023 – 03/2024"
       }
     ],
     "skills": [
-      { "name": "Ứng dụng mobile", "description": "Android (Kotlin, Java, Jetpack Compose), Flutter (Dart), React Native (TypeScript, Expo)" },
-      { "name": "Phát triển SDK", "description": "Thiết kế API công khai, giữ API tương thích qua các phiên bản, hỗ trợ đối tác tích hợp và viết module native" },
-      { "name": "Kiến trúc ứng dụng", "description": "Tổ chức app theo module, Clean Architecture, MVVM, Coroutines và Flow" },
-      { "name": "Hiệu năng và độ ổn định", "description": "Tối ưu hiệu năng khi chạy, xử lý vấn đề tương thích thiết bị và theo dõi crash" },
-      { "name": "Phát hành và kiếm tiền từ app", "description": "Kiểm tra tích hợp tự động, theo dõi số liệu, phát hành tính năng theo từng đợt, mua hàng trong app và quảng cáo" }
+      { "name": "Phát triển ứng dụng di động", "description": "Android (Kotlin, Java, Jetpack Compose), Flutter (Dart), React Native (TypeScript, Expo)" },
+      { "name": "Phát triển SDK", "description": "Thiết kế API cho bên tích hợp, duy trì khả năng tương thích giữa các phiên bản và viết mô-đun native" },
+      { "name": "Kiến trúc ứng dụng", "description": "Tổ chức ứng dụng theo mô-đun, áp dụng Clean Architecture và MVVM, xử lý bất đồng bộ với Coroutines và Flow" },
+      { "name": "Hiệu năng và độ ổn định", "description": "Tối ưu tốc độ phản hồi, xử lý lỗi tương thích thiết bị và theo dõi các lỗi khiến ứng dụng bị thoát" },
+      { "name": "Phát hành và doanh thu ứng dụng", "description": "Kiểm tra tích hợp tự động, phát hành theo từng đợt, theo dõi số liệu, tích hợp quảng cáo và mua hàng trong ứng dụng" }
     ],
     "services": [
       {
-        "title": "Ứng dụng mobile",
-        "description": "Mình làm app đa nền tảng với Flutter và React Native, hoặc viết riêng cho Android bằng Kotlin. Mình từng tích hợp quảng cáo, mua hàng trong app và theo dõi số liệu khi phát hành tính năng mới."
+        "title": "Ứng dụng di động",
+        "description": "Mình viết ứng dụng Android bằng Kotlin và ứng dụng đa nền tảng bằng Flutter hoặc React Native. Mình cũng từng tích hợp quảng cáo, mua hàng trong ứng dụng và theo dõi số liệu sau khi phát hành."
       },
       {
         "title": "SDK và tích hợp",
-        "description": "Mình từng viết SDK cho eKYC ngân hàng, chấm điểm tín dụng và quảng cáo trong app. Mình cũng làm ứng dụng mẫu để đội tích hợp có thể chạy thử SDK."
+        "description": "Mình từng viết SDK để xác minh danh tính cho ngân hàng, chấm điểm tín dụng và hiển thị quảng cáo. Mình cũng xây dựng ứng dụng mẫu để đội tích hợp có thể chạy thử."
       },
       {
         "title": "Thiết bị và công cụ quản lý",
-        "description": "Mình tích hợp camera, đầu đọc NFC và SDK sinh trắc học vào kiosk và thiết bị nhận diện khuôn mặt. Phần web và backend giúp đội vận hành theo dõi và cập nhật thiết bị từ xa."
+        "description": "Mình tích hợp camera, đầu đọc NFC và SDK sinh trắc học cho kiosk và máy nhận diện khuôn mặt. Mình cũng làm công cụ web để đội vận hành theo dõi tình trạng và cập nhật phần mềm từ xa."
       }
     ]
   },
   "portfolio": {
     "title": "Dự án",
     "viewProject": "Xem dự án",
-    "contactForCode": "Hỏi về mã nguồn",
+    "contactForCode": "Trao đổi về mã nguồn",
     "projects": {
       "mobileStarterKits": {
-        "description": "4 mẫu ứng dụng và 3 mẫu SDK cho Android, Flutter và React Native. App Android có hai bản dùng Jetpack Compose hoặc XML/ViewBinding. Các mẫu SDK có định nghĩa kiểu lỗi và app mẫu để thử tích hợp."
+        "description": "Bộ khởi tạo gồm 4 mẫu ứng dụng và 3 mẫu SDK cho Android, Flutter và React Native. Riêng ứng dụng Android có hai lựa chọn: Jetpack Compose hoặc XML/ViewBinding. Mỗi mẫu SDK có ứng dụng để thử tích hợp và định nghĩa rõ các loại lỗi."
       },
       "deskAcross": {
-        "description": "Đưa con trỏ qua mép màn hình Mac để dùng chung chuột và bàn phím với thiết bị Android. DeskAcross kết nối qua USB hoặc Wi-Fi, đồng bộ văn bản đã sao chép theo cả hai chiều. Có thể tải từ GitHub hoặc cài qua Homebrew."
+        "description": "Đưa con trỏ qua mép màn hình Mac để chuyển sang điều khiển thiết bị Android bằng cùng chuột và bàn phím. DeskAcross kết nối qua USB hoặc Wi-Fi và đồng bộ văn bản sao chép theo cả hai chiều. Có thể tải từ GitHub hoặc cài bằng Homebrew."
       },
       "viettel": {
-        "description": "Mình làm ứng dụng kiosk Android cho Viettel để kiểm tra giấy tờ tùy thân và hộ chiếu. Kiosk đọc vùng MRZ và chip NFC, đối chiếu khuôn mặt, hỗ trợ ký số và thanh toán QR trên môi trường thử nghiệm VNPAY."
+        "description": "Mình xây dựng ứng dụng kiosk Android cho Viettel để xác minh giấy tờ tùy thân và hộ chiếu. Kiosk đọc vùng MRZ và chip NFC, đối chiếu khuôn mặt, hỗ trợ ký số và thử nghiệm thanh toán QR qua VNPAY."
       },
       "fileRecovery": {
-        "description": "Ứng dụng Android để tìm, xem trước và khôi phục ảnh, video, âm thanh và tài liệu đã xóa mà không cần root máy. App viết bằng Kotlin, dùng Hilt, Coroutines và Scoped Storage, có tích hợp SDK quảng cáo.",
+        "description": "Ứng dụng Android tìm, xem trước và khôi phục ảnh, video, tệp âm thanh và tài liệu đã xóa mà không cần root. Mình viết ứng dụng bằng Kotlin, dùng Hilt, Coroutines và Scoped Storage, đồng thời tích hợp SDK quảng cáo.",
         "ctaLabel": "Liên hệ về dự án"
       },
       "deviceManagement": {
-        "description": "Hệ thống quản lý thiết bị nhận diện khuôn mặt chạy Android tại SunWorld của SunGroup. Bảng điều khiển hiển thị trạng thái và số liệu thiết bị theo thời gian thực, đồng thời cho phép cập nhật APK từ xa."
+        "description": "Hệ thống quản lý thiết bị nhận diện khuôn mặt chạy Android tại SunWorld của SunGroup. Đội vận hành có thể xem trạng thái và thông số của từng thiết bị theo thời gian thực, rồi cập nhật APK từ xa ngay trên bảng điều khiển."
       },
       "coffeeShop": {
-        "description": "Website và app cho quán cà phê. Khách có thể xem danh mục và gửi phản hồi, còn quản trị viên có quyền riêng. Dự án dùng React, React Native, Node.js và MySQL."
+        "description": "Website và ứng dụng cho quán cà phê, với quyền riêng cho khách và quản trị viên. Khách có thể xem danh mục sản phẩm và gửi phản hồi. Dự án dùng React, React Native, Node.js và MySQL."
       },
       "raincaster": {
-        "description": "Raincaster dùng mô hình SVM để dự đoán lượng mưa theo thời gian thực. Giao diện viết bằng React và backend dùng Flask."
+        "description": "Raincaster là bản demo dùng mô hình SVM để ước tính có mưa hay không. Giao diện viết bằng React, phần máy chủ dùng Flask."
       },
       "dsoft": {
-        "description": "Ứng dụng Flutter giúp spa quản lý lịch hẹn, ca làm, hàng trong kho và thanh toán. DSoft cũng có báo cáo doanh thu."
+        "description": "Ứng dụng Flutter giúp spa quản lý lịch hẹn, ca làm, tồn kho và thanh toán. Chủ spa có thể xem báo cáo doanh thu ngay trong ứng dụng."
       },
       "github": {
-        "description": "Trên GitHub, mình chia sẻ thêm các dự án mã nguồn mở và những ý tưởng đang thử nghiệm.",
+        "description": "Mình đăng thêm các dự án mã nguồn mở và những thử nghiệm cá nhân trên GitHub.",
         "ctaLabel": "Xem GitHub"
       }
     }
   },
   "contact": {
     "title": "Liên hệ",
-    "description": "Nếu bạn muốn hợp tác làm dự án hoặc trao đổi thêm về công việc, cứ nhắn mình nhé.",
+    "description": "Bạn có dự án muốn hợp tác hoặc muốn trao đổi thêm về công việc? Gửi mình một lời nhắn nhé.",
     "form": {
       "name": "Họ và tên",
       "email": "Địa chỉ email",
       "subject": "Tiêu đề",
-      "message": "Tin nhắn",
+      "message": "Nội dung tin nhắn",
       "send": "Gửi tin nhắn",
-      "sending": "Đang gửi...",
+      "sending": "Đang gửi…",
       "success": "Đã gửi tin nhắn. Cảm ơn bạn!",
-      "error": "Chưa gửi được tin nhắn. Bạn thử lại sau nhé.",
+      "error": "Không gửi được tin nhắn. Bạn thử lại sau nhé.",
       "validation": {
-        "required": "Bạn điền mục này nhé.",
+        "required": "Bạn vui lòng điền mục này.",
         "nameMin": "Họ và tên cần có ít nhất 2 ký tự.",
-        "emailInvalid": "Bạn kiểm tra lại địa chỉ email nhé.",
+        "emailInvalid": "Email chưa đúng định dạng.",
         "messageMin": "Tin nhắn cần có ít nhất 10 ký tự.",
-        "fixBeforeSubmit": "Bạn kiểm tra lại các mục được đánh dấu trước khi gửi nhé."
+        "fixBeforeSubmit": "Bạn kiểm tra các mục được đánh dấu rồi gửi lại nhé."
       }
     },
     "info": {
@@ -158,30 +158,30 @@
   },
   "resume": {
     "title": "CV",
-    "description": "Xem CV của mình để biết thêm về kinh nghiệm làm ứng dụng mobile, SDK và phần mềm cho thiết bị.",
-    "downloadCV": "Tải PDF",
-    "viewPdf": "Xem PDF gốc",
-    "readText": "Đọc bản chữ",
-    "contents": "Các mục trong CV",
+    "description": "CV tổng hợp kinh nghiệm của mình về phát triển ứng dụng di động, SDK và phần mềm cho thiết bị Android.",
+    "downloadCV": "Tải CV (PDF)",
+    "viewPdf": "Xem bản PDF",
+    "readText": "Đọc CV tiếng Việt",
+    "contents": "Mục lục CV",
     "pdfZoom": "Thu phóng PDF",
     "pdfDocument": "Các trang PDF",
     "zoomIn": "Phóng to",
     "zoomOut": "Thu nhỏ",
-    "fitToWidth": "Vừa ngang",
-    "openInNewTab": "Mở ở tab mới",
+    "fitToWidth": "Vừa chiều rộng",
+    "openInNewTab": "Mở PDF trong tab mới",
     "pdfLoading": "Đang tải PDF…",
-    "pdfError": "Chưa tải được bản xem PDF. Bạn có thể mở PDF gốc trong tab mới.",
+    "pdfError": "Không tải được bản xem trước. Bạn có thể mở tệp PDF trong tab mới.",
     "lastUpdated": "Cập nhật lần cuối",
     "outdatedPreviewTitle": "Mình đang cập nhật CV",
-    "outdatedPreviewDescription": "Mình đang bổ sung kinh nghiệm mới vào CV. Nếu cần bản mới nhất, bạn có thể nhắn mình.",
-    "contactForLatestCv": "Nhắn mình để xin CV",
-    "pdfTitle": "CV gốc (PDF tiếng Anh)"
+    "outdatedPreviewDescription": "Nếu bạn cần CV ngay, hãy nhắn mình để nhận bản mới nhất.",
+    "contactForLatestCv": "Liên hệ để nhận CV mới",
+    "pdfTitle": "CV tiếng Anh (PDF gốc)"
   },
   "footer": {
     "copyright": "© 2026"
   },
   "meta": {
     "title": "Nguyễn Phúc Thành | Lập trình viên mobile",
-    "description": "Nguyễn Phúc Thành, lập trình viên mobile ở Hà Nội. Mình làm ứng dụng đa nền tảng, SDK, phần mềm cho thiết bị và công cụ web để quản lý thiết bị từ xa."
+    "description": "Portfolio của Nguyễn Phúc Thành, lập trình viên tại Hà Nội chuyên về ứng dụng di động, SDK và phần mềm quản lý thiết bị Android từ xa."
   }
 }
