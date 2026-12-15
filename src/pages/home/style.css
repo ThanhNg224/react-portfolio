@@ -306,9 +306,6 @@ section {
     color: var(--primary-color)
 }
 
-.intro_sec .h_bg-image {
-    filter: saturate(0.5);
-}
 /* CV Download Button Styles */
 .cv_download_section {
     margin-top: 1rem;
@@ -436,7 +433,6 @@ section {
         border: 3px solid var(--secondary-color) !important;
         box-shadow: 0 0 0 4px var(--primary-color), 0 0 0 6px rgba(128, 128, 128, 0.25), 0 10px 25px rgba(0, 0, 0, 0.35) !important;
         flex-shrink: 0 !important;
-        filter: saturate(0.85);
         transition: transform 0.3s ease, box-shadow 0.3s ease;
     }
 
