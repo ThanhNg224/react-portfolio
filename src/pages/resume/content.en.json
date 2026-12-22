@@ -67,12 +67,12 @@
           ]
         },
         {
-          "title": "DeskAcross – Mac-to-Android Input Sharing",
-          "subtitle": "Swift, Java, macOS, Android, ADB",
+          "title": "DeskAcross – Mac and Windows Input Sharing for Android",
+          "subtitle": "Swift, C# / WPF, Java, macOS, Windows, Android, ADB",
           "url": "https://github.com/ThanhNg224/DeskAcross",
           "bullets": [
-            "Built a macOS app and Android service that hand off mouse and keyboard control at the screen edge.",
-            "Relayed input over USB and Wi-Fi via ADB, synced clipboard text in both directions, and released builds via GitHub and Homebrew."
+            "Built desktop apps for macOS and Windows with a shared Android service for screen-edge mouse and keyboard handoff.",
+            "Relayed input over USB and Wi-Fi via ADB and synced clipboard text in both directions. Released macOS ZIP/Homebrew builds and a Windows 11 x64 installer and portable ZIP."
           ]
         },
         {

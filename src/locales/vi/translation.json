@@ -104,7 +104,7 @@
         "description": "Bộ khởi tạo gồm 4 mẫu ứng dụng và 3 mẫu SDK cho Android, Flutter và React Native. Riêng ứng dụng Android có hai lựa chọn: Jetpack Compose hoặc XML/ViewBinding. Mỗi mẫu SDK có ứng dụng để thử tích hợp và định nghĩa rõ các loại lỗi."
       },
       "deskAcross": {
-        "description": "Đưa con trỏ qua mép màn hình Mac để chuyển sang điều khiển thiết bị Android bằng cùng chuột và bàn phím. DeskAcross kết nối qua USB hoặc Wi-Fi và đồng bộ văn bản sao chép theo cả hai chiều. Có thể tải từ GitHub hoặc cài bằng Homebrew."
+        "description": "Dùng chuột và bàn phím trên máy Mac hoặc PC chạy Windows 11 để điều khiển thiết bị Android, chỉ cần đưa con trỏ qua mép màn hình. DeskAcross kết nối qua USB hoặc Wi-Fi và cho phép sao chép văn bản qua lại giữa hai thiết bị."
       },
       "viettel": {
         "description": "Mình xây dựng ứng dụng kiosk Android cho Viettel để xác minh giấy tờ tùy thân và hộ chiếu. Kiosk đọc vùng MRZ và chip NFC, đối chiếu khuôn mặt, hỗ trợ ký số và thử nghiệm thanh toán QR qua VNPAY."
