@@ -67,12 +67,12 @@
           ]
         },
         {
-          "title": "DeskAcross – Chia sẻ chuột và bàn phím từ Mac sang Android",
-          "subtitle": "Swift, Java, macOS, Android, ADB",
+          "title": "DeskAcross – Điều khiển Android từ Mac và Windows",
+          "subtitle": "Swift, C# / WPF, Java, macOS, Windows, Android, ADB",
           "url": "https://github.com/ThanhNg224/DeskAcross",
           "bullets": [
-            "Xây dựng ứng dụng macOS và dịch vụ Android để chuyển điều khiển chuột, bàn phím sang Android khi con trỏ đi qua mép màn hình Mac.",
-            "Chuyển tiếp thao tác qua USB hoặc Wi-Fi bằng ADB, đồng bộ văn bản đã sao chép theo hai chiều và phát hành ứng dụng qua GitHub và Homebrew."
+            "Xây dựng ứng dụng cho macOS và Windows, dùng chung dịch vụ Android để chuyển điều khiển chuột và bàn phím khi con trỏ đi qua mép màn hình.",
+            "Chuyển tiếp thao tác qua USB hoặc Wi-Fi bằng ADB, đồng bộ văn bản đã sao chép theo hai chiều. Phát hành bản macOS qua ZIP và Homebrew, bản Windows 11 x64 qua bộ cài đặt và ZIP dùng ngay."
           ]
         },
         {
