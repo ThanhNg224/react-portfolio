@@ -29,7 +29,7 @@
   "about": {
     "title": "Giới thiệu",
     "personalTitle": "Đôi nét về mình",
-    "personalDescription": "Hiện mình phát triển SDK eKYC cho ngân hàng số tại Kalapa. Với các dự án tích hợp cho Shinhan Bank và VPBank, mình viết ứng dụng mẫu để đối tác thử SDK, hỗ trợ kiểm thử nội bộ và cùng đội kỹ thuật của đối tác xử lý các vấn đề về hiệu năng, tương thích thiết bị.\n\nTrước đó, mình làm phiên bản Android của HeyJapan, ứng dụng học tiếng Nhật có hơn 10 triệu người học trên thế giới. Mình phát triển các tính năng bài học và bài tập, tích hợp quảng cáo và mua hàng trong ứng dụng, rồi theo dõi số liệu khi phát hành tính năng mới.\n\nMình cũng từng viết phần mềm cho kiosk xác minh danh tính và thiết bị nhận diện khuôn mặt dùng để chấm công, kiểm soát ra vào. Để đội vận hành không phải thao tác trên từng máy, mình tham gia xây dựng bảng điều khiển web để theo dõi và cập nhật thiết bị từ xa.\n\nNgoài Android, mình từng làm ứng dụng với Flutter và React Native. Với bộ mẫu SDK cho Expo, mình viết phần tích hợp Android bằng Kotlin và iOS bằng Swift. Mình tốt nghiệp ngành Kỹ thuật Đa phương tiện tại Đại học Bách khoa Hà Nội.",
+    "personalDescription": "Hiện mình phát triển SDK eKYC cho các ứng dụng ngân hàng số tại KALAPA. Trong các dự án tích hợp với ngân hàng và đối tác tài chính lớn, mình xây dựng ứng dụng mẫu để thử SDK, hỗ trợ kiểm thử nội bộ và phối hợp với đội kỹ thuật của đối tác xử lý các vấn đề về hiệu năng, tương thích thiết bị.\n\nTrước đó, mình làm phiên bản Android của HeyJapan, ứng dụng học tiếng Nhật có hơn 10 triệu người học trên thế giới. Mình phát triển các tính năng bài học và bài tập, tích hợp quảng cáo và mua hàng trong ứng dụng, rồi theo dõi số liệu khi phát hành tính năng mới.\n\nMình cũng từng viết phần mềm cho kiosk xác minh danh tính và thiết bị nhận diện khuôn mặt dùng để chấm công, kiểm soát ra vào. Để đội vận hành không phải thao tác trên từng máy, mình tham gia xây dựng bảng điều khiển web để theo dõi và cập nhật thiết bị từ xa.\n\nNgoài Android, mình từng làm ứng dụng với Flutter và React Native. Với bộ mẫu SDK cho Expo, mình viết phần tích hợp Android bằng Kotlin và iOS bằng Swift. Mình tốt nghiệp ngành Kỹ thuật Đa phương tiện tại Đại học Bách khoa Hà Nội.",
     "sections": {
       "education": "Học vấn",
       "certifications": "Chứng chỉ",
@@ -54,17 +54,17 @@
     "workTimeline": [
       {
         "jobtitle": "Lập trình viên mobile – SDK eKYC",
-        "where": "Kalapa JSC (Hà Nội)",
+        "where": "KALAPA (Hà Nội)",
         "date": "06/2026 – Hiện tại"
       },
       {
         "jobtitle": "Lập trình viên mobile – HeyJapan",
-        "where": "Công ty Cổ phần Công nghệ eUp (eUp Group), Hà Nội",
+        "where": "eUp Group (Hà Nội)",
         "date": "04/2025 – 05/2026"
       },
       {
         "jobtitle": "Lập trình viên full-stack (tập trung vào mobile)",
-        "where": "ATIN – Advanced Technology Innovations (Hà Nội)",
+        "where": "ATIN (Hà Nội)",
         "date": "03/2024 – 04/2025"
       },
       {

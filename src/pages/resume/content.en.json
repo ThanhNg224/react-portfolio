@@ -9,19 +9,19 @@
       "title": "Experience",
       "entries": [
         {
-          "title": "Kalapa JSC",
+          "title": "KALAPA",
           "subtitle": "Mobile Developer – Fintech SDK (eKYC)",
           "date": "June 2026 – Present",
           "location": "Hanoi, Vietnam",
           "bullets": [
-            "Develop and maintain mobile eKYC SDKs for digital banking, including integrations for Shinhan Bank and VPBank.",
+            "Develop and maintain mobile eKYC SDKs for digital banking, supporting integrations with major banks and financial partners.",
             "Build reference applications to support partner integration and internal quality assurance.",
             "Work with partner engineering teams to resolve device compatibility and performance issues during SDK integration.",
             "Optimize real-time biometric processing to improve the responsiveness of identity verification flows."
           ]
         },
         {
-          "title": "eUp Technology Joint Stock Company (eUp Group)",
+          "title": "eUp Group",
           "subtitle": "Mobile Developer – HeyJapan Language Learning App",
           "date": "April 2025 – May 2026",
           "location": "Hanoi, Vietnam",
@@ -32,7 +32,7 @@
           ]
         },
         {
-          "title": "ATIN – Advanced Technology Innovations",
+          "title": "ATIN",
           "subtitle": "Fullstack Developer (Mobile Focus)",
           "date": "March 2024 – April 2025",
           "location": "Hanoi, Vietnam",
