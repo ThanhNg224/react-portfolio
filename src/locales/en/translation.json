@@ -29,7 +29,7 @@
   "about": {
     "title": "About me",
     "personalTitle": "A bit about myself",
-    "personalDescription": "I'm Nguyen Phuc Thanh, a Mobile Developer based in Hanoi and a Multimedia Engineering graduate from Hanoi University of Science and Technology. I work with Flutter, React Native, and native Android, and I've built an Expo native module in Kotlin and Swift.\n\nAt Kalapa JSC, I develop eKYC SDKs for mobile banking apps, including integrations for Shinhan Bank and VPBank. I build demo apps for partner integrations and internal QA, and work with bank engineering teams on device compatibility and performance.\n\nAt eUp Group, I worked on the Android app for HeyJapan, a Japanese-learning app with over 10 million learners worldwide. My work covered learning flows, advertising, in-app purchases, analytics, and feature rollouts.\n\nBeyond phone apps, I've built kiosk and face terminal software for identity verification, attendance tracking, and access control. I also helped build a web dashboard for monitoring those devices and updating them remotely.",
+    "personalDescription": "I'm Nguyen Phuc Thanh, a Mobile Developer based in Hanoi and a Multimedia Engineering graduate from Hanoi University of Science and Technology. I work with Flutter, React Native, and native Android, and I've built an Expo native module in Kotlin and Swift.\n\nAt KALAPA, I develop eKYC SDKs for mobile banking apps and support integrations with major banks and financial partners. I build demo apps for partner integrations and internal QA, and work with partner engineering teams on device compatibility and performance.\n\nAt eUp Group, I worked on the Android app for HeyJapan, a Japanese-learning app with over 10 million learners worldwide. My work covered learning flows, advertising, in-app purchases, analytics, and feature rollouts.\n\nBeyond phone apps, I've built kiosk and face terminal software for identity verification, attendance tracking, and access control. I also helped build a web dashboard for monitoring those devices and updating them remotely.",
     "sections": {
       "education": "Education",
       "certifications": "Certifications",
@@ -54,17 +54,17 @@
     "workTimeline": [
       {
         "jobtitle": "Mobile Developer – Fintech SDK (eKYC)",
-        "where": "Kalapa JSC (Hanoi)",
+        "where": "KALAPA (Hanoi)",
         "date": "Jun 2026 – Present"
       },
       {
         "jobtitle": "Mobile Developer – HeyJapan Language Learning App",
-        "where": "eUp Technology Joint Stock Company (eUp Group), Hanoi",
+        "where": "eUp Group (Hanoi)",
         "date": "Apr 2025 – May 2026"
       },
       {
         "jobtitle": "Full-stack Developer (Mobile-focused)",
-        "where": "ATIN – Advanced Technology Innovations (Hanoi)",
+        "where": "ATIN (Hanoi)",
         "date": "Mar 2024 – Apr 2025"
       },
       {

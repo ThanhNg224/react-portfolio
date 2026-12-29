@@ -9,19 +9,19 @@
       "title": "Kinh nghiệm",
       "entries": [
         {
-          "title": "Kalapa JSC",
+          "title": "KALAPA",
           "subtitle": "Lập trình viên mobile (SDK eKYC)",
           "date": "Tháng 6/2026 – Hiện tại",
           "location": "Hà Nội, Việt Nam",
           "bullets": [
-            "Phát triển, bảo trì SDK eKYC cho ứng dụng ngân hàng số, trong đó có các dự án tích hợp với Shinhan Bank và VPBank.",
+            "Phát triển, bảo trì SDK eKYC cho các ứng dụng ngân hàng số và hỗ trợ tích hợp với các ngân hàng, đối tác tài chính lớn.",
             "Viết ứng dụng mẫu để đối tác tích hợp SDK và đội QA kiểm thử nội bộ.",
             "Phối hợp với đội kỹ thuật của đối tác để xử lý lỗi tương thích thiết bị và hiệu năng trong quá trình tích hợp SDK.",
             "Tối ưu xử lý sinh trắc học theo thời gian thực để các bước xác minh phản hồi nhanh hơn."
           ]
         },
         {
-          "title": "Công ty Cổ phần Công nghệ eUp (eUp Group)",
+          "title": "eUp Group",
           "subtitle": "Lập trình viên Android cho HeyJapan",
           "date": "Tháng 4/2025 – Tháng 5/2026",
           "location": "Hà Nội, Việt Nam",
@@ -32,7 +32,7 @@
           ]
         },
         {
-          "title": "ATIN – Advanced Technology Innovations",
+          "title": "ATIN",
           "subtitle": "Lập trình viên full-stack (tập trung vào mobile)",
           "date": "Tháng 3/2024 – Tháng 4/2025",
           "location": "Hà Nội, Việt Nam",
