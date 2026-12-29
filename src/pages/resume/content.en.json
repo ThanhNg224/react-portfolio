@@ -1,8 +1,8 @@
 {
   "name": "Nguyen Phuc Thanh",
-  "headline": "Mobile Developer",
+  "headline": "Software Engineer",
   "location": "Hanoi, Vietnam",
-  "summary": "Mobile Developer building apps and SDKs across native Android (Kotlin), Flutter (Dart), and React Native. My SDK work spans banking eKYC, credit scoring, and mobile advertising. On HeyJapan, a Japanese-learning app with 10M+ learners worldwide, I worked across core Android features, monetization, analytics, and feature rollouts. I also build software for Android-powered devices used for identity verification, attendance tracking, and access control.",
+  "summary": "Software Engineer with 3+ years of experience in software development, including a C++ internship. I build mobile apps, SDKs and cross-platform tools. My core expertise is Android, with hands-on experience in Flutter, React Native, macOS, Windows and Node.js. I focus on performance and reliability, from integrating biometric hardware to shipping banking SDKs and learning features.",
   "sections": [
     {
       "id": "experience",
@@ -26,9 +26,9 @@
           "date": "April 2025 – May 2026",
           "location": "Hanoi, Vietnam",
           "bullets": [
-            "Delivered core Android features for HeyJapan, a large-scale consumer learning app.",
-            "Built learning and assessment workflows and optimized app performance on low-end devices.",
-            "Supported monetization and controlled feature rollouts through advertising, in-app purchases, analytics, and remote configuration."
+            "Built learning and assessment features for HeyJapan, a Japanese learning app with 10M+ learners, and optimized Android performance on low-end devices.",
+            "Shipped Premium upgrade prompts on Android. Set triggers at lesson completion, adapted banners to screen sizes and limited repeat offers.",
+            "Integrated ads and in-app purchases and used analytics and remote configuration to roll out features in stages."
           ]
         },
         {
@@ -71,8 +71,8 @@
           "subtitle": "Swift, C# / WPF, Java, macOS, Windows, Android, ADB",
           "url": "https://github.com/ThanhNg224/DeskAcross",
           "bullets": [
-            "Built desktop apps for macOS and Windows with a shared Android service for screen-edge mouse and keyboard handoff.",
-            "Relayed input over USB and Wi-Fi via ADB and synced clipboard text in both directions. Released macOS ZIP/Homebrew builds and a Windows 11 x64 installer and portable ZIP."
+            "Built open-source macOS and Windows apps with a shared Android service. Moving the pointer past the screen edge transfers mouse and keyboard control to Android.",
+            "Relayed input and synced clipboard text both ways over USB or Wi-Fi via ADB. Released macOS builds via ZIP and Homebrew, plus a Windows 11 x64 installer and portable ZIP."
           ]
         },
         {
@@ -116,6 +116,10 @@
         {
           "title": "Mobile SDK Development",
           "subtitle": "Public API design, API compatibility, partner integration, native modules"
+        },
+        {
+          "title": "Desktop & Backend",
+          "subtitle": "Swift (macOS), C# / WPF (Windows), Node.js, Next.js, MongoDB, WebSocket"
         },
         {
           "title": "Application Architecture",

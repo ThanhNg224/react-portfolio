@@ -1,8 +1,8 @@
 {
   "name": "Nguyễn Phúc Thành",
-  "headline": "Lập trình viên mobile",
+  "headline": "Kỹ sư phần mềm",
   "location": "Hà Nội, Việt Nam",
-  "summary": "Mình phát triển ứng dụng và SDK với Android (Kotlin), Flutter (Dart) và React Native. Các SDK mình từng làm phục vụ xác minh danh tính cho ngân hàng, chấm điểm tín dụng và quảng cáo. Với HeyJapan, ứng dụng học tiếng Nhật có hơn 10 triệu người học trên thế giới, mình phát triển các tính năng chính trên Android, tích hợp quảng cáo và mua hàng trong ứng dụng, theo dõi số liệu và phát hành tính năng. Mình cũng viết phần mềm cho thiết bị Android dùng để xác minh danh tính, chấm công và kiểm soát ra vào.",
+  "summary": "Mình là kỹ sư phần mềm với hơn 3 năm kinh nghiệm, tính cả kỳ thực tập C++. Thế mạnh của mình là Android. Mình cũng phát triển ứng dụng với Flutter và React Native, viết công cụ cho macOS và Windows, đồng thời xây dựng dịch vụ backend với Node.js. Từ tích hợp thiết bị sinh trắc học đến phát hành SDK ngân hàng và tính năng học ngoại ngữ, mình chú trọng hiệu năng và độ ổn định.",
   "sections": [
     {
       "id": "experience",
@@ -10,7 +10,7 @@
       "entries": [
         {
           "title": "KALAPA",
-          "subtitle": "Lập trình viên mobile (SDK eKYC)",
+          "subtitle": "Lập trình viên mobile – SDK eKYC",
           "date": "Tháng 6/2026 – Hiện tại",
           "location": "Hà Nội, Việt Nam",
           "bullets": [
@@ -22,13 +22,13 @@
         },
         {
           "title": "eUp Group",
-          "subtitle": "Lập trình viên Android cho HeyJapan",
+          "subtitle": "Lập trình viên mobile – HeyJapan",
           "date": "Tháng 4/2025 – Tháng 5/2026",
           "location": "Hà Nội, Việt Nam",
           "bullets": [
-            "Phát triển các tính năng chính trên Android cho HeyJapan, ứng dụng học tiếng Nhật.",
-            "Xây dựng luồng học và đánh giá kết quả, đồng thời tối ưu ứng dụng cho thiết bị cấu hình thấp.",
-            "Tích hợp quảng cáo và mua hàng trong ứng dụng; dùng số liệu và cấu hình từ xa để triển khai tính năng theo từng đợt."
+            "Phát triển tính năng học và kiểm tra trên Android cho HeyJapan, ứng dụng học tiếng Nhật có hơn 10 triệu người học. Tối ưu hiệu năng trên thiết bị cấu hình thấp.",
+            "Phụ trách tính năng giới thiệu gói Premium từ phát triển đến phát hành. Đặt điều kiện hiển thị khi kết thúc bài học, điều chỉnh banner theo kích thước màn hình và hạn chế lặp lại lời mời.",
+            "Tích hợp quảng cáo và mua hàng trong ứng dụng, theo dõi số liệu và triển khai tính năng theo từng đợt bằng cấu hình từ xa."
           ]
         },
         {
@@ -71,7 +71,7 @@
           "subtitle": "Swift, C# / WPF, Java, macOS, Windows, Android, ADB",
           "url": "https://github.com/ThanhNg224/DeskAcross",
           "bullets": [
-            "Xây dựng ứng dụng cho macOS và Windows, dùng chung dịch vụ Android để chuyển điều khiển chuột và bàn phím khi con trỏ đi qua mép màn hình.",
+            "Phát triển ứng dụng mã nguồn mở cho macOS và Windows, dùng chung dịch vụ Android. Khi con trỏ đi qua mép màn hình, người dùng có thể điều khiển Android bằng chuột và bàn phím của máy tính.",
             "Chuyển tiếp thao tác qua USB hoặc Wi-Fi bằng ADB, đồng bộ văn bản đã sao chép theo hai chiều. Phát hành bản macOS qua ZIP và Homebrew, bản Windows 11 x64 qua bộ cài đặt và ZIP dùng ngay."
           ]
         },
@@ -90,8 +90,8 @@
           "subtitle": "Kotlin, MVVM, Hilt, Jetpack, Coroutines, Material 3, Ads SDK (IAA)",
           "bullets": [
             "Xây dựng ứng dụng Android để quét, xem trước và khôi phục ảnh, video, tệp âm thanh và tài liệu đã xóa mà không cần root.",
-            "Tích hợp quảng cáo dạng banner, xen kẽ và có thưởng qua SDK phân phối bằng JitPack.",
-            "Dùng MVVM và Hilt để tổ chức mã, Coroutines và Flow cho thao tác đọc ghi bất đồng bộ, Scoped Storage và quyền lúc chạy để giới hạn truy cập tệp."
+            "Tích hợp quảng cáo dạng banner, xen kẽ và có thưởng qua SDK tùy chỉnh phân phối bằng JitPack.",
+            "Dùng MVVM và Hilt để tổ chức mã, Coroutines và Flow cho thao tác đọc ghi bất đồng bộ, Scoped Storage và cơ chế cấp quyền khi chạy để truy cập tệp an toàn."
           ]
         },
         {
@@ -116,6 +116,10 @@
         {
           "title": "Phát triển SDK",
           "subtitle": "Thiết kế API, duy trì khả năng tương thích giữa các phiên bản, viết mô-đun native và hỗ trợ đối tác tích hợp"
+        },
+        {
+          "title": "Ứng dụng máy tính và backend",
+          "subtitle": "Swift (macOS), C# / WPF (Windows), Node.js, Next.js, MongoDB, WebSocket"
         },
         {
           "title": "Kiến trúc ứng dụng",

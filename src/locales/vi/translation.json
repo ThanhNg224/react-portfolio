@@ -12,11 +12,11 @@
   "home": {
     "title": "Chào bạn, mình là Phúc Thành",
     "animated": {
-      "first": "Lập trình viên mobile",
-      "second": "Phát triển ứng dụng và SDK",
-      "third": "Tích hợp thiết bị Android"
+      "first": "Kỹ sư phần mềm",
+      "second": "Ứng dụng di động và SDK",
+      "third": "Công cụ cho macOS và Windows"
     },
-    "description": "Mình phát triển ứng dụng di động và SDK tại Hà Nội. Mình cũng viết phần mềm cho kiosk Android và xây dựng công cụ web để quản lý, cập nhật thiết bị từ xa.",
+    "description": "Mình là kỹ sư phần mềm tại Hà Nội. Từ nền tảng Android, mình phát triển SDK eKYC cho ngân hàng, ứng dụng đa nền tảng và dịch vụ quản lý thiết bị từ xa.",
     "cvOutdatedHint": "Nếu cần CV mới nhất, bạn có thể nhắn mình.",
     "buttons": {
       "portfolio": "Xem dự án",
@@ -29,7 +29,7 @@
   "about": {
     "title": "Giới thiệu",
     "personalTitle": "Đôi nét về mình",
-    "personalDescription": "Hiện mình phát triển SDK eKYC cho các ứng dụng ngân hàng số tại KALAPA. Trong các dự án tích hợp với ngân hàng và đối tác tài chính lớn, mình xây dựng ứng dụng mẫu để thử SDK, hỗ trợ kiểm thử nội bộ và phối hợp với đội kỹ thuật của đối tác xử lý các vấn đề về hiệu năng, tương thích thiết bị.\n\nTrước đó, mình làm phiên bản Android của HeyJapan, ứng dụng học tiếng Nhật có hơn 10 triệu người học trên thế giới. Mình phát triển các tính năng bài học và bài tập, tích hợp quảng cáo và mua hàng trong ứng dụng, rồi theo dõi số liệu khi phát hành tính năng mới.\n\nMình cũng từng viết phần mềm cho kiosk xác minh danh tính và thiết bị nhận diện khuôn mặt dùng để chấm công, kiểm soát ra vào. Để đội vận hành không phải thao tác trên từng máy, mình tham gia xây dựng bảng điều khiển web để theo dõi và cập nhật thiết bị từ xa.\n\nNgoài Android, mình từng làm ứng dụng với Flutter và React Native. Với bộ mẫu SDK cho Expo, mình viết phần tích hợp Android bằng Kotlin và iOS bằng Swift. Mình tốt nghiệp ngành Kỹ thuật Đa phương tiện tại Đại học Bách khoa Hà Nội.",
+    "personalDescription": "Mình là Nguyễn Phúc Thành, kỹ sư phần mềm tại Hà Nội. Mình tốt nghiệp ngành Kỹ thuật Đa phương tiện tại Đại học Bách khoa Hà Nội. Trong hơn 3 năm làm phần mềm, tính cả kỳ thực tập C++, mình dành nhiều thời gian nhất cho Android.\n\nHiện mình phát triển SDK eKYC cho các ứng dụng ngân hàng số tại KALAPA. Trong các dự án tích hợp với ngân hàng và đối tác tài chính lớn, mình xây dựng ứng dụng mẫu để thử SDK, hỗ trợ kiểm thử nội bộ và phối hợp với đội kỹ thuật của đối tác xử lý các vấn đề về hiệu năng, tương thích thiết bị.\n\nỞ eUp Group, mình phát triển tính năng học và kiểm tra trên HeyJapan, ứng dụng học tiếng Nhật có hơn 10 triệu người học. Mình phụ trách phần giới thiệu gói Premium từ lúc viết mã đến khi phát hành, điều chỉnh banner theo kích thước màn hình, chọn thời điểm hiển thị sau bài học và hạn chế lặp lại lời mời.\n\nMình cũng từng viết phần mềm cho kiosk xác minh danh tính và thiết bị nhận diện khuôn mặt dùng để chấm công, kiểm soát ra vào. Để đội vận hành không phải thao tác trên từng máy, mình tham gia xây dựng bảng điều khiển web để theo dõi và cập nhật thiết bị từ xa.\n\nMình viết DeskAcross để dùng chuột và bàn phím của Mac hoặc máy Windows trên Android. Mình cũng xây dựng bộ mẫu ứng dụng và SDK cho Android, Flutter và React Native, trong đó có mô-đun Expo viết bằng Kotlin và Swift.",
     "sections": {
       "education": "Học vấn",
       "certifications": "Chứng chỉ",
@@ -76,6 +76,7 @@
     "skills": [
       { "name": "Phát triển ứng dụng di động", "description": "Android (Kotlin, Java, Jetpack Compose), Flutter (Dart), React Native (TypeScript, Expo)" },
       { "name": "Phát triển SDK", "description": "Thiết kế API cho bên tích hợp, duy trì khả năng tương thích giữa các phiên bản và viết mô-đun native" },
+      { "name": "Ứng dụng máy tính và backend", "description": "Swift (macOS), C# / WPF (Windows), Node.js, Next.js, MongoDB, WebSocket" },
       { "name": "Kiến trúc ứng dụng", "description": "Tổ chức ứng dụng theo mô-đun, áp dụng Clean Architecture và MVVM, xử lý bất đồng bộ với Coroutines và Flow" },
       { "name": "Hiệu năng và độ ổn định", "description": "Tối ưu tốc độ phản hồi, xử lý lỗi tương thích thiết bị và theo dõi các lỗi khiến ứng dụng bị thoát" },
       { "name": "Phát hành và doanh thu ứng dụng", "description": "Kiểm tra tích hợp tự động, phát hành theo từng đợt, theo dõi số liệu, tích hợp quảng cáo và mua hàng trong ứng dụng" }
@@ -87,7 +88,7 @@
       },
       {
         "title": "SDK và tích hợp",
-        "description": "Mình từng viết SDK để xác minh danh tính cho ngân hàng, chấm điểm tín dụng và hiển thị quảng cáo. Mình cũng xây dựng ứng dụng mẫu để đội tích hợp có thể chạy thử."
+        "description": "Mình từng viết SDK để xác minh danh tính cho ngân hàng, chấm điểm tín dụng và hiển thị quảng cáo. Mình cũng xây dựng ứng dụng mẫu để đội tích hợp có thể chạy thử và viết mô-đun Expo bằng Kotlin và Swift."
       },
       {
         "title": "Thiết bị và công cụ quản lý",
@@ -104,7 +105,7 @@
         "description": "Bộ khởi tạo gồm 4 mẫu ứng dụng và 3 mẫu SDK cho Android, Flutter và React Native. Riêng ứng dụng Android có hai lựa chọn: Jetpack Compose hoặc XML/ViewBinding. Mỗi mẫu SDK có ứng dụng để thử tích hợp và định nghĩa rõ các loại lỗi."
       },
       "deskAcross": {
-        "description": "Dùng chuột và bàn phím trên máy Mac hoặc PC chạy Windows 11 để điều khiển thiết bị Android, chỉ cần đưa con trỏ qua mép màn hình. DeskAcross kết nối qua USB hoặc Wi-Fi và cho phép sao chép văn bản qua lại giữa hai thiết bị."
+        "description": "Dùng chuột và bàn phím trên máy Mac hoặc PC chạy Windows 11 để điều khiển thiết bị Android, chỉ cần đưa con trỏ qua mép màn hình. Dự án mã nguồn mở DeskAcross kết nối qua USB hoặc Wi-Fi và cho phép sao chép văn bản qua lại giữa hai thiết bị."
       },
       "viettel": {
         "description": "Mình xây dựng ứng dụng kiosk Android cho Viettel để xác minh giấy tờ tùy thân và hộ chiếu. Kiosk đọc vùng MRZ và chip NFC, đối chiếu khuôn mặt, hỗ trợ ký số và thử nghiệm thanh toán QR qua VNPAY."
@@ -158,7 +159,7 @@
   },
   "resume": {
     "title": "CV",
-    "description": "CV tổng hợp kinh nghiệm của mình về phát triển ứng dụng di động, SDK và phần mềm cho thiết bị Android.",
+    "description": "Xem hoặc tải CV của mình về phát triển ứng dụng di động, SDK, công cụ cho máy tính và dịch vụ backend.",
     "downloadCV": "Tải CV (PDF)",
     "viewPdf": "Xem bản PDF",
     "readText": "Đọc CV tiếng Việt",
@@ -181,7 +182,7 @@
     "copyright": "© 2026"
   },
   "meta": {
-    "title": "Nguyễn Phúc Thành | Lập trình viên mobile",
-    "description": "Portfolio của Nguyễn Phúc Thành, lập trình viên tại Hà Nội chuyên về ứng dụng di động, SDK và phần mềm quản lý thiết bị Android từ xa."
+    "title": "Nguyễn Phúc Thành | Kỹ sư phần mềm",
+    "description": "Nguyễn Phúc Thành, kỹ sư phần mềm tại Hà Nội, phát triển ứng dụng di động, SDK ngân hàng, công cụ cho máy tính và dịch vụ backend."
   }
 }

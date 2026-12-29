@@ -12,11 +12,11 @@
   "home": {
     "title": "I'm Thanh Nguyen",
     "animated": {
-      "first": "Mobile Developer",
-      "second": "I build apps and reusable SDKs",
-      "third": "I connect apps, devices, and services"
+      "first": "Software Engineer",
+      "second": "I build mobile apps and SDKs",
+      "third": "I build tools for Mac and Windows"
     },
-    "description": "I'm a Mobile Developer based in Hanoi. I build mobile apps across platforms and work on the systems around them, including reusable SDKs, device integrations, and web tools for monitoring and updates.",
+    "description": "I'm a software engineer based in Hanoi. I build Android and cross-platform apps, banking SDKs, desktop tools and backend services for connected devices.",
     "cvOutdatedHint": "The CV is currently being refreshed. Please check back soon or contact me if you need the latest version.",
     "buttons": {
       "portfolio": "View projects",
@@ -29,7 +29,7 @@
   "about": {
     "title": "About me",
     "personalTitle": "A bit about myself",
-    "personalDescription": "I'm Nguyen Phuc Thanh, a Mobile Developer based in Hanoi and a Multimedia Engineering graduate from Hanoi University of Science and Technology. I work with Flutter, React Native, and native Android, and I've built an Expo native module in Kotlin and Swift.\n\nAt KALAPA, I develop eKYC SDKs for mobile banking apps and support integrations with major banks and financial partners. I build demo apps for partner integrations and internal QA, and work with partner engineering teams on device compatibility and performance.\n\nAt eUp Group, I worked on the Android app for HeyJapan, a Japanese-learning app with over 10 million learners worldwide. My work covered learning flows, advertising, in-app purchases, analytics, and feature rollouts.\n\nBeyond phone apps, I've built kiosk and face terminal software for identity verification, attendance tracking, and access control. I also helped build a web dashboard for monitoring those devices and updating them remotely.",
+    "personalDescription": "I'm Nguyen Phuc Thanh, a software engineer based in Hanoi and a Multimedia Engineering graduate of Hanoi University of Science and Technology. In 3+ years of software development, including a C++ internship, I’ve spent most of my time building for Android.\n\nAt KALAPA, I develop eKYC SDKs for mobile banking apps and support integrations with major banks and financial partners. I build demo apps for partner integrations and internal QA, and work with partner engineering teams on device compatibility and performance.\n\nAt eUp Group, I built learning and assessment features for HeyJapan, a Japanese learning app with over 10 million learners. I took Premium prompts from implementation to release, adapting banners to different screen sizes, choosing when an offer could appear after a lesson and limiting how often it repeated.\n\nBeyond phone apps, I've built kiosk and face terminal software for identity verification, attendance tracking, and access control. I also helped build a web dashboard for monitoring those devices and updating them remotely.\n\nI built DeskAcross so I could use a Mac or Windows keyboard and mouse on Android. I also built app and SDK starters for Android, Flutter and React Native, including an Expo module written in Kotlin and Swift.",
     "sections": {
       "education": "Education",
       "certifications": "Certifications",
@@ -76,6 +76,7 @@
     "skills": [
       { "name": "Mobile development", "description": "Android (Kotlin, Java, Jetpack Compose), Flutter (Dart), React Native (TypeScript, Expo)" },
       { "name": "Mobile SDK development", "description": "Public API design, API compatibility, partner integration, native modules" },
+      { "name": "Desktop and backend", "description": "Swift (macOS), C# / WPF (Windows), Node.js, Next.js, MongoDB, WebSocket" },
       { "name": "Application architecture", "description": "Modular architecture, Clean Architecture, MVVM, Coroutines and Flow" },
       { "name": "Mobile performance and reliability", "description": "Runtime performance, device compatibility, crash monitoring" },
       { "name": "App delivery and monetization", "description": "Automated integration checks, analytics, controlled rollouts, in-app purchases, ads" }
@@ -104,7 +105,7 @@
         "description": "Four app starters and three SDK starters for Android, Flutter, and React Native. The Android app starters cover both Jetpack Compose and XML/ViewBinding. The SDK starters include typed errors and example host apps."
       },
       "deskAcross": {
-        "description": "Use your Mac or Windows 11 PC’s mouse and keyboard on Android by moving the pointer past the edge of your screen. DeskAcross connects over USB or Wi-Fi and shares clipboard text in both directions."
+        "description": "Use your Mac or Windows 11 PC’s mouse and keyboard on Android by moving the pointer past the edge of your screen. This open-source tool connects over USB or Wi-Fi and shares clipboard text in both directions."
       },
       "viettel": {
         "description": "Android kiosk for Viettel that verifies IDs and passports using MRZ OCR, NFC chip reading, and face matching. It integrates digital signing and VNPAY sandbox QR payments."
@@ -158,7 +159,7 @@
   },
   "resume": {
     "title": "Resume",
-    "description": "View or download my CV for my work across mobile apps, SDKs, and connected devices.",
+    "description": "View or download my software engineering resume covering mobile apps, SDKs, desktop tools and backend services.",
     "downloadCV": "Download PDF",
     "viewPdf": "View original PDF",
     "readText": "Read text version",
@@ -181,7 +182,7 @@
     "copyright": "© 2026"
   },
   "meta": {
-    "title": "Nguyen Phuc Thanh | Mobile Developer",
-    "description": "Nguyen Phuc Thanh builds mobile apps, SDKs, device integrations, and supporting web tools. Based in Hanoi."
+    "title": "Nguyen Phuc Thanh | Software Engineer",
+    "description": "Nguyen Phuc Thanh is a software engineer in Hanoi building mobile apps, banking SDKs, desktop tools and backend services."
   }
 }
